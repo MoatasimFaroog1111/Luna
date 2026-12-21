@@ -1,5 +1,17 @@
 # Athmar Finance LLM | دراسة التنفيذ ودليل المختبر
 
+## واجهة أثمار المحلية
+
+[تحميل برنامج التشغيل والواجهة](https://github.com/MoatasimFaroog1111/Luna/raw/refs/heads/main/Athmar-local.zip) · [تحميل نموذج أثمار المدرّب 1.12 GB](https://github.com/MoatasimFaroog1111/Luna/raw/refs/heads/main/Athmar-Q4_K_M.gguf) · [دليل Windows](LOCAL.md)
+
+فكّ الضغط وضع ملف النموذج بجانب `app.py` ثم شغّل `Start-Athmar.cmd`. تدعم الواجهة مطابقة القوالب باستخدام Python فقط. يتطلب تشغيل النموذج مكتبة `llama-cpp-python`. تحقق من حجم الملف عند تنزيل المستودع كأرشيف لأن Git LFS قد يضع مؤشّرًا بدل الأوزان.
+
+![واجهة أثمار](web-preview.png)
+
+نسخة تجريبية لا ترحّل قيودًا. حقق النموذج بعد التدريب 180/180 على قوالب الاختبار الاصطناعية في Colab و11/15 على فحص آخر بعد الدمج والضغط. راجع [نتائج الفحص](evaluation/probe.json). بقية الدراسة توثق مراحل التطوير السابقة.
+
+## التدريب والنموذج الأساسي
+
 [![فتح دفتر تدريب أثمار على Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MoatasimFaroog1111/Luna/blob/main/Athmar-T4.ipynb)
 
 لتدريب QLoRA اختر **Runtime → Change runtime type → T4 GPU** ثم **Runtime → Run all**. يتطلب التدريب توفر T4 في حسابك. يولّد الدفتر البيانات الاصطناعية ويقارن النموذج على نفس النصوص الـ180 قبل التدريب وبعده. احفظ ملف `Athmar-T4.zip` الذي يضم أوزان التعديل وتقرير `comparison.json` قبل انتهاء الجلسة. إذا تعذر الوصول عبر GitHub، نزّل [دفتر T4](Athmar-T4.ipynb) وافتحه عبر **File → Upload notebook**.

@@ -1,0 +1,257 @@
+[
+  {
+    "language": "AR",
+    "variant": 0,
+    "document": "فاتورة I8427 | 123.45 + 6.70 | الإجمالي SAR 130.15",
+    "expected": {
+      "kind": "invoice",
+      "id": "I8427",
+      "ref": null,
+      "amount": 13015
+    },
+    "exact": false,
+    "seconds": 6.987117421999756,
+    "raw": "{\"kind\": \"invoice\", \"id\": \"I8427\", \"ref\": \"null\", \"amount\": 13015}",
+    "verified_template": {
+      "kind": "invoice",
+      "id": "I8427",
+      "amount": 13015,
+      "ref": null
+    }
+  },
+  {
+    "language": "AR",
+    "variant": 1,
+    "document": "سداد P8888 SAR 30.01 المرجع I8427",
+    "expected": {
+      "kind": "payment",
+      "id": "P8888",
+      "ref": "I8427",
+      "amount": 3001
+    },
+    "exact": true,
+    "seconds": 6.579765387999942,
+    "raw": "{\"kind\": \"payment\", \"id\": \"P8888\", \"ref\": \"I8427\", \"amount\": 3001}",
+    "verified_template": {
+      "kind": "payment",
+      "id": "P8888",
+      "amount": 3001,
+      "ref": "I8427"
+    }
+  },
+  {
+    "language": "AR",
+    "variant": 2,
+    "document": "سداد P8889 SAR 5.00",
+    "expected": {
+      "kind": "payment",
+      "id": "P8889",
+      "ref": null,
+      "amount": 500
+    },
+    "exact": false,
+    "seconds": 3.266139851999924,
+    "raw": "{\"kind\": \"payment\", \"id\": \"P8889\", \"ref\": null, \"amount\": 5000}",
+    "verified_template": null
+  },
+  {
+    "language": "AR",
+    "variant": 3,
+    "document": "الإجمالي SAR 130.15 | فاتورة I8427",
+    "expected": {
+      "kind": "invoice",
+      "id": "I8427",
+      "ref": null,
+      "amount": 13015
+    },
+    "exact": true,
+    "seconds": 2.190840764999848,
+    "raw": "{\"kind\": \"invoice\", \"id\": \"I8427\", \"ref\": null, \"amount\": 13015}",
+    "verified_template": null
+  },
+  {
+    "language": "AR",
+    "variant": 4,
+    "document": "المرجع: I8427 | سداد P8888 | SAR 30.01",
+    "expected": {
+      "kind": "payment",
+      "id": "P8888",
+      "ref": "I8427",
+      "amount": 3001
+    },
+    "exact": true,
+    "seconds": 3.4202480320000177,
+    "raw": "{\"kind\": \"payment\", \"id\": \"P8888\", \"ref\": \"I8427\", \"amount\": 3001}",
+    "verified_template": null
+  },
+  {
+    "language": "EN",
+    "variant": 0,
+    "document": "Invoice I8427 | 123.45 + 6.70 | Total SAR 130.15",
+    "expected": {
+      "kind": "invoice",
+      "id": "I8427",
+      "ref": null,
+      "amount": 13015
+    },
+    "exact": true,
+    "seconds": 3.2784329799997067,
+    "raw": "{\"kind\": \"invoice\", \"id\": \"I8427\", \"ref\": null, \"amount\": 13015}",
+    "verified_template": {
+      "kind": "invoice",
+      "id": "I8427",
+      "amount": 13015,
+      "ref": null
+    }
+  },
+  {
+    "language": "EN",
+    "variant": 1,
+    "document": "Payment P8888 SAR 30.01 Reference I8427",
+    "expected": {
+      "kind": "payment",
+      "id": "P8888",
+      "ref": "I8427",
+      "amount": 3001
+    },
+    "exact": true,
+    "seconds": 2.921678798999892,
+    "raw": "{\"kind\": \"payment\", \"id\": \"P8888\", \"ref\": \"I8427\", \"amount\": 3001}",
+    "verified_template": {
+      "kind": "payment",
+      "id": "P8888",
+      "amount": 3001,
+      "ref": "I8427"
+    }
+  },
+  {
+    "language": "EN",
+    "variant": 2,
+    "document": "Payment P8889 SAR 5.00",
+    "expected": {
+      "kind": "payment",
+      "id": "P8889",
+      "ref": null,
+      "amount": 500
+    },
+    "exact": false,
+    "seconds": 1.8084054549999564,
+    "raw": "{\"kind\": \"payment\", \"id\": \"P8889\", \"ref\": null, \"amount\": 5000}",
+    "verified_template": null
+  },
+  {
+    "language": "EN",
+    "variant": 3,
+    "document": "Total SAR 130.15 | Invoice I8427",
+    "expected": {
+      "kind": "invoice",
+      "id": "I8427",
+      "ref": null,
+      "amount": 13015
+    },
+    "exact": true,
+    "seconds": 1.9686720270001388,
+    "raw": "{\"kind\": \"invoice\", \"id\": \"I8427\", \"ref\": null, \"amount\": 13015}",
+    "verified_template": null
+  },
+  {
+    "language": "EN",
+    "variant": 4,
+    "document": "Reference: I8427 | Payment P8888 | SAR 30.01",
+    "expected": {
+      "kind": "payment",
+      "id": "P8888",
+      "ref": "I8427",
+      "amount": 3001
+    },
+    "exact": true,
+    "seconds": 2.4160130969999045,
+    "raw": "{\"kind\": \"payment\", \"id\": \"P8888\", \"ref\": \"I8427\", \"amount\": 3001}",
+    "verified_template": null
+  },
+  {
+    "language": "FR",
+    "variant": 0,
+    "document": "Facture I8427 | 123.45 + 6.70 | Total SAR 130.15",
+    "expected": {
+      "kind": "invoice",
+      "id": "I8427",
+      "ref": null,
+      "amount": 13015
+    },
+    "exact": true,
+    "seconds": 3.6067000869998083,
+    "raw": "{\"kind\": \"invoice\", \"id\": \"I8427\", \"ref\": null, \"amount\": 13015}",
+    "verified_template": {
+      "kind": "invoice",
+      "id": "I8427",
+      "amount": 13015,
+      "ref": null
+    }
+  },
+  {
+    "language": "FR",
+    "variant": 1,
+    "document": "Paiement P8888 SAR 30.01 Référence I8427",
+    "expected": {
+      "kind": "payment",
+      "id": "P8888",
+      "ref": "I8427",
+      "amount": 3001
+    },
+    "exact": true,
+    "seconds": 4.004399356999784,
+    "raw": "{\"kind\": \"payment\", \"id\": \"P8888\", \"ref\": \"I8427\", \"amount\": 3001}",
+    "verified_template": {
+      "kind": "payment",
+      "id": "P8888",
+      "amount": 3001,
+      "ref": "I8427"
+    }
+  },
+  {
+    "language": "FR",
+    "variant": 2,
+    "document": "Paiement P8889 SAR 5.00",
+    "expected": {
+      "kind": "payment",
+      "id": "P8889",
+      "ref": null,
+      "amount": 500
+    },
+    "exact": false,
+    "seconds": 2.6020287660003305,
+    "raw": "{\"kind\": \"payment\", \"id\": \"P8889\", \"ref\": null, \"amount\": 5000}",
+    "verified_template": null
+  },
+  {
+    "language": "FR",
+    "variant": 3,
+    "document": "Total SAR 130.15 | Facture I8427",
+    "expected": {
+      "kind": "invoice",
+      "id": "I8427",
+      "ref": null,
+      "amount": 13015
+    },
+    "exact": true,
+    "seconds": 3.5160011819998545,
+    "raw": "{\"kind\": \"invoice\", \"id\": \"I8427\", \"ref\": null, \"amount\": 13015}",
+    "verified_template": null
+  },
+  {
+    "language": "FR",
+    "variant": 4,
+    "document": "Référence: I8427 | Paiement P8888 | SAR 30.01",
+    "expected": {
+      "kind": "payment",
+      "id": "P8888",
+      "ref": "I8427",
+      "amount": 3001
+    },
+    "exact": true,
+    "seconds": 4.68817252000008,
+    "raw": "{\"kind\": \"payment\", \"id\": \"P8888\", \"ref\": \"I8427\", \"amount\": 3001}",
+    "verified_template": null
+  }
+]

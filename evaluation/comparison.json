@@ -1,0 +1,93 @@
+{
+  "gpu": "Tesla T4",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "steps": 106,
+  "loss": 0.03257164865169885,
+  "before": {
+    "seconds": 114.46477832899996,
+    "all": {
+      "total": 180,
+      "exact": 0,
+      "fields": {
+        "kind": 0,
+        "id": 0,
+        "ref": 0,
+        "amount": 0
+      }
+    },
+    "AR": {
+      "total": 60,
+      "exact": 0,
+      "fields": {
+        "kind": 0,
+        "id": 0,
+        "ref": 0,
+        "amount": 0
+      }
+    },
+    "EN": {
+      "total": 60,
+      "exact": 0,
+      "fields": {
+        "kind": 0,
+        "id": 0,
+        "ref": 0,
+        "amount": 0
+      }
+    },
+    "FR": {
+      "total": 60,
+      "exact": 0,
+      "fields": {
+        "kind": 0,
+        "id": 0,
+        "ref": 0,
+        "amount": 0
+      }
+    }
+  },
+  "after": {
+    "seconds": 83.36104431399986,
+    "all": {
+      "total": 180,
+      "exact": 180,
+      "fields": {
+        "kind": 180,
+        "id": 180,
+        "ref": 180,
+        "amount": 180
+      }
+    },
+    "AR": {
+      "total": 60,
+      "exact": 60,
+      "fields": {
+        "kind": 60,
+        "id": 60,
+        "ref": 60,
+        "amount": 60
+      }
+    },
+    "EN": {
+      "total": 60,
+      "exact": 60,
+      "fields": {
+        "kind": 60,
+        "id": 60,
+        "ref": 60,
+        "amount": 60
+      }
+    },
+    "FR": {
+      "total": 60,
+      "exact": 60,
+      "fields": {
+        "kind": 60,
+        "id": 60,
+        "ref": 60,
+        "amount": 60
+      }
+    }
+  },
+  "delta_percentage_points": 100.0
+}

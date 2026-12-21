@@ -4,7 +4,8 @@ import re
 from decimal import Decimal
 from finance_ai import LABELS
 
-VALUE = r'([0-9]+\.[0-9]{2})'
+# Keep integer halalas within the browser's exact numeric range.
+VALUE = r'([0-9]{1,13}\.[0-9]{2})'
 
 
 def parse_document(text):

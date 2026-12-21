@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أثمار | المساعد المالي</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="shade"></div>
+<aside>
+ <div class="rail"><button data-icon="menu" id="toggle" title="طي القائمة"></button><button data-icon="search" id="search" title="البحث في المحادثات"></button></div>
+ <button class="new" id="new" data-icon="square-pen">محادثة جديدة</button>
+ <button id="library" data-icon="library">مكتبة الأمثلة</button>
+ <button id="guide" data-icon="circle-help">دليل الاستخدام</button>
+ <div class="sep"></div>
+ <h3>المحادثات الأخيرة</h3>
+ <div id="history"></div>
+ <div class="railbottom"><button data-icon="settings" id="settings">الإعدادات</button><div class="local"><i></i>معالجة محلية</div></div>
+</aside>
+<main>
+ <header>
+  <button data-icon="menu" id="open" title="فتح القائمة"></button>
+  <button id="brand">أثمار <small>المالي</small><span data-icon="chevron-down"></span></button>
+  <div class="spacer"></div>
+  <button id="private" data-icon="message-circle-dashed" title="محادثة مؤقتة" aria-pressed="false"></button>
+  <button id="profile" title="عن أثمار">أ</button>
+ </header>
+ <div id="scroll"><section id="thread" aria-live="polite"></section></div>
+ <section id="start">
+  <div class="intro"><img src="mark.svg" alt="" width="69" height="69"><h1>بماذا نبدأ اليوم؟</h1></div>
+  <form>
+   <textarea id="input" rows="2" dir="auto" maxlength="600" placeholder="أدخل نص فاتورة أو عملية سداد…" aria-label="نص المستند"></textarea>
+   <div class="tools">
+    <input id="file" type="file" accept=".txt,text/plain" hidden>
+    <button type="button" id="attach" data-icon="plus" title="إرفاق ملف نصي TXT"></button>
+    <button type="button" id="mode" data-icon="sliders-horizontal"><span></span><span data-icon="chevron-down"></span></button>
+    <div class="spacer"></div><small id="count"></small>
+    <button id="send" data-icon="arrow-up" title="إرسال" disabled></button>
+   </div>
+  </form>
+  <div class="ideas">
+   <button data-icon="receipt" id="invoice">تحليل فاتورة</button>
+   <button data-icon="wallet" id="payment">مراجعة سداد</button>
+   <button data-icon="file-check-2" id="check">فحص المرجع</button>
+   <button data-icon="lightbulb" id="more">أمثلة أخرى</button>
+  </div>
+ </section>
+ <footer>قد يخطئ أثمار في قراءة المبالغ. تحقّق من النتائج قبل استخدامها.</footer>
+</main>
+<dialog><div class="heading"><h2></h2><button id="close" data-icon="x" title="إغلاق"></button></div><div id="body"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
