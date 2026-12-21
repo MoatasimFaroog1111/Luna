@@ -1,0 +1,1 @@
+f35174e8465bc02ef1abb76e25ead8e549e55f37a8500171ae5a342cb9ea20c7  Athmar-Q4_K_M.gguf
