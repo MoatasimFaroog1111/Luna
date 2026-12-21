@@ -1,0 +1,3422 @@
+[
+  {
+    "lang": "AR",
+    "document": "فاتورة I1170 | 4040.06 + 94.47 | الإجمالي SAR 4134.53",
+    "target": {
+      "kind": "invoice",
+      "id": "I1170",
+      "ref": null,
+      "amount": 413453
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1170\",\n  \"ref\": \"4040.06 + 94.47\",\n  \"amount\": 4134.53\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.64704664300001
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1170 SAR 996.57 المرجع I1170",
+    "target": {
+      "kind": "payment",
+      "id": "P1170",
+      "ref": "I1170",
+      "amount": 99657
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1170\",\n  \"ref\": \"I1170\",\n  \"amount\": 996.57\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.1747437090000403
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1170 | 4040.06 + 94.47 | Total SAR 4134.53",
+    "target": {
+      "kind": "invoice",
+      "id": "I1170",
+      "ref": null,
+      "amount": 413453
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1170\",\n  \"ref\": \"4134.53\",\n  \"amount\": 4134.53\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.7757832439999675
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1170 SAR 996.57 Reference I1170",
+    "target": {
+      "kind": "payment",
+      "id": "P1170",
+      "ref": "I1170",
+      "amount": 99657
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1170\",\n  \"ref\": \"I1170\",\n  \"amount\": 996.57\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.54709615400003
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1170 | 4040.06 + 94.47 | Total SAR 4134.53",
+    "target": {
+      "kind": "invoice",
+      "id": "I1170",
+      "ref": null,
+      "amount": 413453
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1170\",\n  \"ref\": \"4040.06 + 94.47\",\n  \"amount\": 4134.53\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.093428614999993
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1170 SAR 996.57 Référence I1170",
+    "target": {
+      "kind": "payment",
+      "id": "P1170",
+      "ref": "I1170",
+      "amount": 99657
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1170\",\n  \"ref\": \"I1170\",\n  \"amount\": 996.57\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.031754696999997
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1171 | 2671.95 + 7.28 | الإجمالي SAR 2679.23",
+    "target": {
+      "kind": "invoice",
+      "id": "I1171",
+      "ref": null,
+      "amount": 267923
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1171\",\n  \"ref\": \"2671.95\",\n  \"amount\": 2679.23\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.565723633000005
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1171 SAR 2286.20 المرجع I1171",
+    "target": {
+      "kind": "payment",
+      "id": "P1171",
+      "ref": "I1171",
+      "amount": 228620
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1171\",\n  \"ref\": \"I1171\",\n  \"amount\": 2286.20\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.915450709999959
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1171 | 2671.95 + 7.28 | Total SAR 2679.23",
+    "target": {
+      "kind": "invoice",
+      "id": "I1171",
+      "ref": null,
+      "amount": 267923
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1171\",\n  \"ref\": \"2671.95 + 7.28\",\n  \"amount\": 2679.23\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.081975211999975
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1171 SAR 2286.20 Reference I1171",
+    "target": {
+      "kind": "payment",
+      "id": "P1171",
+      "ref": "I1171",
+      "amount": 228620
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1171\",\n  \"ref\": \"I1171\",\n  \"amount\": 2286.20\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.8112869079999996
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1171 | 2671.95 + 7.28 | Total SAR 2679.23",
+    "target": {
+      "kind": "invoice",
+      "id": "I1171",
+      "ref": null,
+      "amount": 267923
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1171\",\n  \"ref\": \"2671.95 + 7.28\",\n  \"amount\": 2679.23\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.7991045499999814
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1171 SAR 2286.20 Référence I1171",
+    "target": {
+      "kind": "payment",
+      "id": "P1171",
+      "ref": "I1171",
+      "amount": 228620
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1171\",\n  \"ref\": \"I1171\",\n  \"amount\": 2286.20\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.8256277459999524
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1172 | 18.73 + 85.19 | الإجمالي SAR 103.92",
+    "target": {
+      "kind": "invoice",
+      "id": "I1172",
+      "ref": null,
+      "amount": 10392
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1172\",\n  \"ref\": \"I1172\",\n  \"amount\": 103.92\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.620784555
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1172 SAR 16.52",
+    "target": {
+      "kind": "payment",
+      "id": "P1172",
+      "ref": null,
+      "amount": 1652
+    },
+    "raw": "{\n  \"kind\": \"payment\",\n  \"id\": \"P1172\",\n  \"ref\": null,\n  \"amount\": 16.52\n}",
+    "exact": false,
+    "fields": {
+      "kind": true,
+      "id": true,
+      "ref": true,
+      "amount": false
+    },
+    "seconds": 2.226408997999954
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1172 | 18.73 + 85.19 | Total SAR 103.92",
+    "target": {
+      "kind": "invoice",
+      "id": "I1172",
+      "ref": null,
+      "amount": 10392
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1172\",\n  \"ref\": \"I1172\",\n  \"amount\": 103.92\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.789220587999978
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1172 SAR 16.52",
+    "target": {
+      "kind": "payment",
+      "id": "P1172",
+      "ref": null,
+      "amount": 1652
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1172\",\n  \"ref\": null,\n  \"amount\": 16.52\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.113141608000035
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1172 | 18.73 + 85.19 | Total SAR 103.92",
+    "target": {
+      "kind": "invoice",
+      "id": "I1172",
+      "ref": null,
+      "amount": 10392
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1172\",\n  \"ref\": \"I1172\",\n  \"amount\": 103.92\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.166396087999999
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1172 SAR 16.52",
+    "target": {
+      "kind": "payment",
+      "id": "P1172",
+      "ref": null,
+      "amount": 1652
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1172\",\n  \"ref\": null,\n  \"amount\": 16.52\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.129973465999967
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1173 | 5647.07 + 32.29 | الإجمالي SAR 5679.36",
+    "target": {
+      "kind": "invoice",
+      "id": "I1173",
+      "ref": null,
+      "amount": 567936
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1173\",\n  \"ref\": \"5647.07 + 32.29\",\n  \"amount\": 5679.36\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 8.094790923000005
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1173 SAR 3819.14 المرجع I1173",
+    "target": {
+      "kind": "payment",
+      "id": "P1173",
+      "ref": "I1173",
+      "amount": 381914
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1173\",\n  \"ref\": \"I1173\",\n  \"amount\": 3819.14\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.7198051130000067
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1173 | 5647.07 + 32.29 | Total SAR 5679.36",
+    "target": {
+      "kind": "invoice",
+      "id": "I1173",
+      "ref": null,
+      "amount": 567936
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1173\",\n  \"ref\": \"5647.07 + 32.29\",\n  \"amount\": 5679.36\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.4385789400000135
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1173 SAR 3819.14 Reference I1173",
+    "target": {
+      "kind": "payment",
+      "id": "P1173",
+      "ref": "I1173",
+      "amount": 381914
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1173\",\n  \"ref\": \"I1173\",\n  \"amount\": 3819.14\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.281710514999986
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1173 | 5647.07 + 32.29 | Total SAR 5679.36",
+    "target": {
+      "kind": "invoice",
+      "id": "I1173",
+      "ref": null,
+      "amount": 567936
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1173\",\n  \"ref\": \"5647.07 + 32.29\",\n  \"amount\": 5679.36\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.9551134769999976
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1173 SAR 3819.14 Référence I1173",
+    "target": {
+      "kind": "payment",
+      "id": "P1173",
+      "ref": "I1173",
+      "amount": 381914
+    },
+    "raw": "{\n  \"kind\": \"payment\",\n  \"id\": \"P1173\",\n  \"ref\": \"I1173\",\n  \"amount\": 3819.14\n}",
+    "exact": false,
+    "fields": {
+      "kind": true,
+      "id": true,
+      "ref": true,
+      "amount": false
+    },
+    "seconds": 4.041101384000001
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1174 | 4523.48 + 11.47 | الإجمالي SAR 4534.95",
+    "target": {
+      "kind": "invoice",
+      "id": "I1174",
+      "ref": null,
+      "amount": 453495
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1174\",\n  \"ref\": \"4523.48 + 11.47\",\n  \"amount\": 4534.95\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.992216014999997
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1174 SAR 3482.52 المرجع I1174",
+    "target": {
+      "kind": "payment",
+      "id": "P1174",
+      "ref": "I1174",
+      "amount": 348252
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1174\",\n  \"ref\": \"I1174\",\n  \"amount\": 3482.52\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.4365498999999886
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1174 | 4523.48 + 11.47 | Total SAR 4534.95",
+    "target": {
+      "kind": "invoice",
+      "id": "I1174",
+      "ref": null,
+      "amount": 453495
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1174\",\n  \"ref\": \"4534.95\",\n  \"amount\": 4534.95\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.745477615000027
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1174 SAR 3482.52 Reference I1174",
+    "target": {
+      "kind": "payment",
+      "id": "P1174",
+      "ref": "I1174",
+      "amount": 348252
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1174\",\n  \"ref\": \"I1174\",\n  \"amount\": 3482.52\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.4428362539999853
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1174 | 4523.48 + 11.47 | Total SAR 4534.95",
+    "target": {
+      "kind": "invoice",
+      "id": "I1174",
+      "ref": null,
+      "amount": 453495
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1174\",\n  \"ref\": \"4523.48 + 11.47\",\n  \"amount\": 4534.95\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.2975480919999995
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1174 SAR 3482.52 Référence I1174",
+    "target": {
+      "kind": "payment",
+      "id": "P1174",
+      "ref": "I1174",
+      "amount": 348252
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1174\",\n  \"ref\": \"I1174\",\n  \"amount\": 3482.52\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.422138758000017
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1175 | 3463.39 + 51.44 | الإجمالي SAR 3514.83",
+    "target": {
+      "kind": "invoice",
+      "id": "I1175",
+      "ref": null,
+      "amount": 351483
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1175\",\n  \"ref\": \"3463.39 + 51.44\",\n  \"amount\": 3514.83\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.1494401329999846
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1175 SAR 653.40 المرجع I1175",
+    "target": {
+      "kind": "payment",
+      "id": "P1175",
+      "ref": "I1175",
+      "amount": 65340
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1175\",\n  \"ref\": \"I1175\",\n  \"amount\": 653.40\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.534559239999965
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1175 | 3463.39 + 51.44 | Total SAR 3514.83",
+    "target": {
+      "kind": "invoice",
+      "id": "I1175",
+      "ref": null,
+      "amount": 351483
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1175\",\n  \"ref\": \"3514.83\",\n  \"amount\": 3514.83\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 11.02458982600001
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1175 SAR 653.40 Reference I1175",
+    "target": {
+      "kind": "payment",
+      "id": "P1175",
+      "ref": "I1175",
+      "amount": 65340
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1175\",\n  \"ref\": \"I1175\",\n  \"amount\": 653.40\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.6551969739999777
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1175 | 3463.39 + 51.44 | Total SAR 3514.83",
+    "target": {
+      "kind": "invoice",
+      "id": "I1175",
+      "ref": null,
+      "amount": 351483
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1175\",\n  \"ref\": \"3463.39 + 51.44\",\n  \"amount\": 3514.83\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.312406456000019
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1175 SAR 653.40 Référence I1175",
+    "target": {
+      "kind": "payment",
+      "id": "P1175",
+      "ref": "I1175",
+      "amount": 65340
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1175\",\n  \"ref\": \"I1175\",\n  \"amount\": 653.40\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.8855911969999966
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1176 | 7548.17 + 49.21 | الإجمالي SAR 7597.38",
+    "target": {
+      "kind": "invoice",
+      "id": "I1176",
+      "ref": null,
+      "amount": 759738
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1176\",\n  \"ref\": \"7548.17 + 49.21\",\n  \"amount\": 7597.38\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 7.381359391000046
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1176 SAR 5317.57",
+    "target": {
+      "kind": "payment",
+      "id": "P1176",
+      "ref": null,
+      "amount": 531757
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1176\",\n  \"ref\": null,\n  \"amount\": 5317.57\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.121273182000039
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1176 | 7548.17 + 49.21 | Total SAR 7597.38",
+    "target": {
+      "kind": "invoice",
+      "id": "I1176",
+      "ref": null,
+      "amount": 759738
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1176\",\n  \"ref\": \"7548.17 + 49.21\",\n  \"amount\": 7597.38\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.150820741000018
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1176 SAR 5317.57",
+    "target": {
+      "kind": "payment",
+      "id": "P1176",
+      "ref": null,
+      "amount": 531757
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1176\",\n  \"ref\": null,\n  \"amount\": 5317.57\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.5866497099999606
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1176 | 7548.17 + 49.21 | Total SAR 7597.38",
+    "target": {
+      "kind": "invoice",
+      "id": "I1176",
+      "ref": null,
+      "amount": 759738
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1176\",\n  \"ref\": \"7548.17 + 49.21\",\n  \"amount\": 7597.38\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.004314861999944
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1176 SAR 5317.57",
+    "target": {
+      "kind": "payment",
+      "id": "P1176",
+      "ref": null,
+      "amount": 531757
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1176\",\n  \"ref\": null,\n  \"amount\": 5317.57\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.2670008989999815
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1177 | 3244.08 + 66.92 | الإجمالي SAR 3311.00",
+    "target": {
+      "kind": "invoice",
+      "id": "I1177",
+      "ref": null,
+      "amount": 331100
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1177\",\n  \"ref\": \"3244.08 + 66.92\",\n  \"amount\": 3311.00\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.177362303000052
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1177 SAR 1710.14 المرجع I1177",
+    "target": {
+      "kind": "payment",
+      "id": "P1177",
+      "ref": "I1177",
+      "amount": 171014
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1177\",\n  \"ref\": \"I1177\",\n  \"amount\": 1710.14\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.8973353090000273
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1177 | 3244.08 + 66.92 | Total SAR 3311.00",
+    "target": {
+      "kind": "invoice",
+      "id": "I1177",
+      "ref": null,
+      "amount": 331100
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1177\",\n  \"ref\": \"3311.00\",\n  \"amount\": 3311.00\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.862772573999962
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1177 SAR 1710.14 Reference I1177",
+    "target": {
+      "kind": "payment",
+      "id": "P1177",
+      "ref": "I1177",
+      "amount": 171014
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1177\",\n  \"ref\": \"I1177\",\n  \"amount\": 1710.14\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.205597705000002
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1177 | 3244.08 + 66.92 | Total SAR 3311.00",
+    "target": {
+      "kind": "invoice",
+      "id": "I1177",
+      "ref": null,
+      "amount": 331100
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1177\",\n  \"ref\": \"3244.08 + 66.92\",\n  \"amount\": 3311.00\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.367963895000003
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1177 SAR 1710.14 Référence I1177",
+    "target": {
+      "kind": "payment",
+      "id": "P1177",
+      "ref": "I1177",
+      "amount": 171014
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1177\",\n  \"ref\": \"I1177\",\n  \"amount\": 1710.14\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.6623522980000303
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1178 | 4220.47 + 48.45 | الإجمالي SAR 4268.92",
+    "target": {
+      "kind": "invoice",
+      "id": "I1178",
+      "ref": null,
+      "amount": 426892
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1178\",\n  \"ref\": \"4220.47 + 48.45\",\n  \"amount\": 4268.92\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.719425561000037
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1178 SAR 2906.72 المرجع I1178",
+    "target": {
+      "kind": "payment",
+      "id": "P1178",
+      "ref": "I1178",
+      "amount": 290672
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1178\",\n  \"ref\": \"I1178\",\n  \"amount\": 2906.72\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.465466014000015
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1178 | 4220.47 + 48.45 | Total SAR 4268.92",
+    "target": {
+      "kind": "invoice",
+      "id": "I1178",
+      "ref": null,
+      "amount": 426892
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1178\",\n  \"ref\": \"4220.47 + 48.45\",\n  \"amount\": 4268.92\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 7.40248709399998
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1178 SAR 2906.72 Reference I1178",
+    "target": {
+      "kind": "payment",
+      "id": "P1178",
+      "ref": "I1178",
+      "amount": 290672
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1178\",\n  \"ref\": \"I1178\",\n  \"amount\": 2906.72\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.018919518000018
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1178 | 4220.47 + 48.45 | Total SAR 4268.92",
+    "target": {
+      "kind": "invoice",
+      "id": "I1178",
+      "ref": null,
+      "amount": 426892
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1178\",\n  \"ref\": \"4220.47 + 48.45\",\n  \"amount\": 4268.92\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 7.168245433000038
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1178 SAR 2906.72 Référence I1178",
+    "target": {
+      "kind": "payment",
+      "id": "P1178",
+      "ref": "I1178",
+      "amount": 290672
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1178\",\n  \"ref\": \"I1178\",\n  \"amount\": 2906.72\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.057685679999963
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1179 | 1335.70 + 31.44 | الإجمالي SAR 1367.14",
+    "target": {
+      "kind": "invoice",
+      "id": "I1179",
+      "ref": null,
+      "amount": 136714
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1179\",\n  \"ref\": \"1335.70 + 31.44\",\n  \"amount\": 1367.14\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.982122393999987
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1179 SAR 1102.18 المرجع I1179",
+    "target": {
+      "kind": "payment",
+      "id": "P1179",
+      "ref": "I1179",
+      "amount": 110218
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1179\",\n  \"ref\": \"I1179\",\n  \"amount\": 1102.18\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.149357586000008
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1179 | 1335.70 + 31.44 | Total SAR 1367.14",
+    "target": {
+      "kind": "invoice",
+      "id": "I1179",
+      "ref": null,
+      "amount": 136714
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1179\",\n  \"ref\": \"1335.70 + 31.44\",\n  \"amount\": 1367.14\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.96037701299997
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1179 SAR 1102.18 Reference I1179",
+    "target": {
+      "kind": "payment",
+      "id": "P1179",
+      "ref": "I1179",
+      "amount": 110218
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1179\",\n  \"ref\": \"I1179\",\n  \"amount\": 1102.18\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.677314205000016
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1179 | 1335.70 + 31.44 | Total SAR 1367.14",
+    "target": {
+      "kind": "invoice",
+      "id": "I1179",
+      "ref": null,
+      "amount": 136714
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1179\",\n  \"ref\": \"1335.70 + 31.44\",\n  \"amount\": 1367.14\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.456925995000006
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1179 SAR 1102.18 Référence I1179",
+    "target": {
+      "kind": "payment",
+      "id": "P1179",
+      "ref": "I1179",
+      "amount": 110218
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1179\",\n  \"ref\": \"I1179\",\n  \"amount\": 1102.18\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.7583218820000184
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1180 | 6973.29 + 62.12 | الإجمالي SAR 7035.41",
+    "target": {
+      "kind": "invoice",
+      "id": "I1180",
+      "ref": null,
+      "amount": 703541
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1180\",\n  \"ref\": \"6973.29 + 62.12\",\n  \"amount\": 7035.41\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.118642861000012
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1180 SAR 1824.81",
+    "target": {
+      "kind": "payment",
+      "id": "P1180",
+      "ref": null,
+      "amount": 182481
+    },
+    "raw": "{\n  \"kind\": \"payment\",\n  \"id\": \"P1180\",\n  \"ref\": null,\n  \"amount\": 1824.81\n}",
+    "exact": false,
+    "fields": {
+      "kind": true,
+      "id": true,
+      "ref": true,
+      "amount": false
+    },
+    "seconds": 3.1722664909999594
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1180 | 6973.29 + 62.12 | Total SAR 7035.41",
+    "target": {
+      "kind": "invoice",
+      "id": "I1180",
+      "ref": null,
+      "amount": 703541
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1180\",\n  \"ref\": \"6973.29 + 62.12\",\n  \"amount\": 7035.41\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.58901116200002
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1180 SAR 1824.81",
+    "target": {
+      "kind": "payment",
+      "id": "P1180",
+      "ref": null,
+      "amount": 182481
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1180\",\n  \"ref\": null,\n  \"amount\": 1824.81\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 13.623855572000025
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1180 | 6973.29 + 62.12 | Total SAR 7035.41",
+    "target": {
+      "kind": "invoice",
+      "id": "I1180",
+      "ref": null,
+      "amount": 703541
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1180\",\n  \"ref\": \"6973.29 + 62.12\",\n  \"amount\": 7035.41\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 18.14273798900001
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1180 SAR 1824.81",
+    "target": {
+      "kind": "payment",
+      "id": "P1180",
+      "ref": null,
+      "amount": 182481
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1180\",\n  \"ref\": null,\n  \"amount\": 1824.81\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 14.390545376999967
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1181 | 6455.14 + 93.25 | الإجمالي SAR 6548.39",
+    "target": {
+      "kind": "invoice",
+      "id": "I1181",
+      "ref": null,
+      "amount": 654839
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1181\",\n  \"ref\": \"6455.14 + 93.25\",\n  \"amount\": 6548.39\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.5516897149999522
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1181 SAR 3155.69 المرجع I1181",
+    "target": {
+      "kind": "payment",
+      "id": "P1181",
+      "ref": "I1181",
+      "amount": 315569
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1181\",\n  \"ref\": \"I1181\",\n  \"amount\": 3155.69\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.5820082940000475
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1181 | 6455.14 + 93.25 | Total SAR 6548.39",
+    "target": {
+      "kind": "invoice",
+      "id": "I1181",
+      "ref": null,
+      "amount": 654839
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1181\",\n  \"ref\": \"6455.14 + 93.25\",\n  \"amount\": 6548.39\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 16.63870492700005
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1181 SAR 3155.69 Reference I1181",
+    "target": {
+      "kind": "payment",
+      "id": "P1181",
+      "ref": "I1181",
+      "amount": 315569
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1181\",\n  \"ref\": \"I1181\",\n  \"amount\": 3155.69\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 10.351812407000011
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1181 | 6455.14 + 93.25 | Total SAR 6548.39",
+    "target": {
+      "kind": "invoice",
+      "id": "I1181",
+      "ref": null,
+      "amount": 654839
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1181\",\n  \"ref\": \"6455.14 + 93.25\",\n  \"amount\": 6548.39\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.90833898599999
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1181 SAR 3155.69 Référence I1181",
+    "target": {
+      "kind": "payment",
+      "id": "P1181",
+      "ref": "I1181",
+      "amount": 315569
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1181\",\n  \"ref\": \"I1181\",\n  \"amount\": 3155.69\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.185325078999995
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1182 | 4259.00 + 89.78 | الإجمالي SAR 4348.78",
+    "target": {
+      "kind": "invoice",
+      "id": "I1182",
+      "ref": null,
+      "amount": 434878
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1182\",\n  \"ref\": \"4259.00 + 89.78\",\n  \"amount\": 4348.78\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.604025099999944
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1182 SAR 2.13 المرجع I1182",
+    "target": {
+      "kind": "payment",
+      "id": "P1182",
+      "ref": "I1182",
+      "amount": 213
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1182\",\n  \"ref\": \"I1182\",\n  \"amount\": 2.13\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.450639612000032
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1182 | 4259.00 + 89.78 | Total SAR 4348.78",
+    "target": {
+      "kind": "invoice",
+      "id": "I1182",
+      "ref": null,
+      "amount": 434878
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1182\",\n  \"ref\": \"4259.00 + 89.78\",\n  \"amount\": 4348.78\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 7.8998248620000595
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1182 SAR 2.13 Reference I1182",
+    "target": {
+      "kind": "payment",
+      "id": "P1182",
+      "ref": "I1182",
+      "amount": 213
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1182\",\n  \"ref\": \"I1182\",\n  \"amount\": 2.13\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.505681293000066
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1182 | 4259.00 + 89.78 | Total SAR 4348.78",
+    "target": {
+      "kind": "invoice",
+      "id": "I1182",
+      "ref": null,
+      "amount": 434878
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1182\",\n  \"ref\": \"4259.00 + 89.78\",\n  \"amount\": 4348.78\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.518550422999965
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1182 SAR 2.13 Référence I1182",
+    "target": {
+      "kind": "payment",
+      "id": "P1182",
+      "ref": "I1182",
+      "amount": 213
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1182\",\n  \"ref\": \"I1182\",\n  \"amount\": 2.13\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.758887366000067
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1183 | 3187.35 + 47.01 | الإجمالي SAR 3234.36",
+    "target": {
+      "kind": "invoice",
+      "id": "I1183",
+      "ref": null,
+      "amount": 323436
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1183\",\n  \"ref\": \"3187.35 + 47.01\",\n  \"amount\": 3234.36\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 13.252949533999981
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1183 SAR 1101.97 المرجع I1183",
+    "target": {
+      "kind": "payment",
+      "id": "P1183",
+      "ref": "I1183",
+      "amount": 110197
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1183\",\n  \"ref\": \"I1183\",\n  \"amount\": 1101.97\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.9184040519999144
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1183 | 3187.35 + 47.01 | Total SAR 3234.36",
+    "target": {
+      "kind": "invoice",
+      "id": "I1183",
+      "ref": null,
+      "amount": 323436
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1183\",\n  \"ref\": \"3187.35 + 47.01\",\n  \"amount\": 3234.36\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.149007637000068
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1183 SAR 1101.97 Reference I1183",
+    "target": {
+      "kind": "payment",
+      "id": "P1183",
+      "ref": "I1183",
+      "amount": 110197
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1183\",\n  \"ref\": \"I1183\",\n  \"amount\": 1101.97\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.398517456000036
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1183 | 3187.35 + 47.01 | Total SAR 3234.36",
+    "target": {
+      "kind": "invoice",
+      "id": "I1183",
+      "ref": null,
+      "amount": 323436
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1183\",\n  \"ref\": \"3187.35 + 47.01\",\n  \"amount\": 3234.36\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.308364719999986
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1183 SAR 1101.97 Référence I1183",
+    "target": {
+      "kind": "payment",
+      "id": "P1183",
+      "ref": "I1183",
+      "amount": 110197
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1183\",\n  \"ref\": \"I1183\",\n  \"amount\": 1101.97\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.401509508000004
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1184 | 4508.70 + 95.03 | الإجمالي SAR 4603.73",
+    "target": {
+      "kind": "invoice",
+      "id": "I1184",
+      "ref": null,
+      "amount": 460373
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1184\",\n  \"ref\": \"4508.70 + 95.03\",\n  \"amount\": 4603.73\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 7.6427309960000684
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1184 SAR 3180.66",
+    "target": {
+      "kind": "payment",
+      "id": "P1184",
+      "ref": null,
+      "amount": 318066
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1184\",\n  \"ref\": null,\n  \"amount\": 3180.66\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 7.241816325000059
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1184 | 4508.70 + 95.03 | Total SAR 4603.73",
+    "target": {
+      "kind": "invoice",
+      "id": "I1184",
+      "ref": null,
+      "amount": 460373
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1184\",\n  \"ref\": \"4603.73\",\n  \"amount\": 4603.73\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 7.251761313999964
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1184 SAR 3180.66",
+    "target": {
+      "kind": "payment",
+      "id": "P1184",
+      "ref": null,
+      "amount": 318066
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1184\",\n  \"ref\": null,\n  \"amount\": 3180.66\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.0378130130000045
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1184 | 4508.70 + 95.03 | Total SAR 4603.73",
+    "target": {
+      "kind": "invoice",
+      "id": "I1184",
+      "ref": null,
+      "amount": 460373
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1184\",\n  \"ref\": \"4508.70 + 95.03\",\n  \"amount\": 4603.73\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 12.184235466000018
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1184 SAR 3180.66",
+    "target": {
+      "kind": "payment",
+      "id": "P1184",
+      "ref": null,
+      "amount": 318066
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1184\",\n  \"ref\": null,\n  \"amount\": 3180.66\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.906107995999946
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1185 | 6866.08 + 52.80 | الإجمالي SAR 6918.88",
+    "target": {
+      "kind": "invoice",
+      "id": "I1185",
+      "ref": null,
+      "amount": 691888
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1185\",\n  \"ref\": \"6866.08 + 52.80\",\n  \"amount\": 6918.88\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.463890907999939
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1185 SAR 4875.76 المرجع I1185",
+    "target": {
+      "kind": "payment",
+      "id": "P1185",
+      "ref": "I1185",
+      "amount": 487576
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1185\",\n  \"ref\": \"I1185\",\n  \"amount\": 4875.76\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 9.913648269000078
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1185 | 6866.08 + 52.80 | Total SAR 6918.88",
+    "target": {
+      "kind": "invoice",
+      "id": "I1185",
+      "ref": null,
+      "amount": 691888
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1185\",\n  \"ref\": \"6918.88\",\n  \"amount\": 6918.88\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 19.24179755700004
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1185 SAR 4875.76 Reference I1185",
+    "target": {
+      "kind": "payment",
+      "id": "P1185",
+      "ref": "I1185",
+      "amount": 487576
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1185\",\n  \"ref\": \"I1185\",\n  \"amount\": 4875.76\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.161031706000017
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1185 | 6866.08 + 52.80 | Total SAR 6918.88",
+    "target": {
+      "kind": "invoice",
+      "id": "I1185",
+      "ref": null,
+      "amount": 691888
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1185\",\n  \"ref\": \"6866.08 + 52.80\",\n  \"amount\": 6918.88\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.500607244999969
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1185 SAR 4875.76 Référence I1185",
+    "target": {
+      "kind": "payment",
+      "id": "P1185",
+      "ref": "I1185",
+      "amount": 487576
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1185\",\n  \"ref\": \"I1185\",\n  \"amount\": 4875.76\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.4426662690000285
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1186 | 4633.46 + 72.45 | الإجمالي SAR 4705.91",
+    "target": {
+      "kind": "invoice",
+      "id": "I1186",
+      "ref": null,
+      "amount": 470591
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1186\",\n  \"ref\": \"4633.46 + 72.45\",\n  \"amount\": 4705.91\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.100622308999959
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1186 SAR 3542.24 المرجع I1186",
+    "target": {
+      "kind": "payment",
+      "id": "P1186",
+      "ref": "I1186",
+      "amount": 354224
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1186\",\n  \"ref\": \"I1186\",\n  \"amount\": 3542.24\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.843710580999982
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1186 | 4633.46 + 72.45 | Total SAR 4705.91",
+    "target": {
+      "kind": "invoice",
+      "id": "I1186",
+      "ref": null,
+      "amount": 470591
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1186\",\n  \"ref\": \"4705.91\",\n  \"amount\": 4705.91\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.425445835999994
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1186 SAR 3542.24 Reference I1186",
+    "target": {
+      "kind": "payment",
+      "id": "P1186",
+      "ref": "I1186",
+      "amount": 354224
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1186\",\n  \"ref\": \"I1186\",\n  \"amount\": 3542.24\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.832509480999988
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1186 | 4633.46 + 72.45 | Total SAR 4705.91",
+    "target": {
+      "kind": "invoice",
+      "id": "I1186",
+      "ref": null,
+      "amount": 470591
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1186\",\n  \"ref\": \"4633.46 + 72.45\",\n  \"amount\": 4705.91\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.491059427999971
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1186 SAR 3542.24 Référence I1186",
+    "target": {
+      "kind": "payment",
+      "id": "P1186",
+      "ref": "I1186",
+      "amount": 354224
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1186\",\n  \"ref\": \"I1186\",\n  \"amount\": 3542.24\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.3505409179999788
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1187 | 2241.82 + 83.76 | الإجمالي SAR 2325.58",
+    "target": {
+      "kind": "invoice",
+      "id": "I1187",
+      "ref": null,
+      "amount": 232558
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1187\",\n  \"ref\": \"2241.82 + 83.76\",\n  \"amount\": 2325.58\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 8.86398508700006
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1187 SAR 1240.43 المرجع I1187",
+    "target": {
+      "kind": "payment",
+      "id": "P1187",
+      "ref": "I1187",
+      "amount": 124043
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1187\",\n  \"ref\": \"I1187\",\n  \"amount\": 1240.43\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.550367857999959
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1187 | 2241.82 + 83.76 | Total SAR 2325.58",
+    "target": {
+      "kind": "invoice",
+      "id": "I1187",
+      "ref": null,
+      "amount": 232558
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1187\",\n  \"ref\": \"2241.82 + 83.76\",\n  \"amount\": 2325.58\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.0737724139999045
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1187 SAR 1240.43 Reference I1187",
+    "target": {
+      "kind": "payment",
+      "id": "P1187",
+      "ref": "I1187",
+      "amount": 124043
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1187\",\n  \"ref\": \"I1187\",\n  \"amount\": 1240.43\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.8431684979999545
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1187 | 2241.82 + 83.76 | Total SAR 2325.58",
+    "target": {
+      "kind": "invoice",
+      "id": "I1187",
+      "ref": null,
+      "amount": 232558
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1187\",\n  \"ref\": \"2241.82 + 83.76\",\n  \"amount\": 2325.58\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 10.211870914999963
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1187 SAR 1240.43 Référence I1187",
+    "target": {
+      "kind": "payment",
+      "id": "P1187",
+      "ref": "I1187",
+      "amount": 124043
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1187\",\n  \"ref\": \"I1187\",\n  \"amount\": 1240.43\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 13.81681495500004
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1188 | 8323.91 + 27.81 | الإجمالي SAR 8351.72",
+    "target": {
+      "kind": "invoice",
+      "id": "I1188",
+      "ref": null,
+      "amount": 835172
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1188\",\n  \"ref\": \"8323.91 + 27.81\",\n  \"amount\": 8351.72\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 10.413371090000055
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1188 SAR 6908.56",
+    "target": {
+      "kind": "payment",
+      "id": "P1188",
+      "ref": null,
+      "amount": 690856
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1188\",\n  \"ref\": null,\n  \"amount\": 6908.56\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.3689221750000797
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1188 | 8323.91 + 27.81 | Total SAR 8351.72",
+    "target": {
+      "kind": "invoice",
+      "id": "I1188",
+      "ref": null,
+      "amount": 835172
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1188\",\n  \"ref\": \"8351.72\",\n  \"amount\": 8351.72\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.671922726000048
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1188 SAR 6908.56",
+    "target": {
+      "kind": "payment",
+      "id": "P1188",
+      "ref": null,
+      "amount": 690856
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1188\",\n  \"ref\": null,\n  \"amount\": 6908.56\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.1344219679999696
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1188 | 8323.91 + 27.81 | Total SAR 8351.72",
+    "target": {
+      "kind": "invoice",
+      "id": "I1188",
+      "ref": null,
+      "amount": 835172
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1188\",\n  \"ref\": \"8323.91 + 27.81\",\n  \"amount\": 8351.72\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.999060350000036
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1188 SAR 6908.56",
+    "target": {
+      "kind": "payment",
+      "id": "P1188",
+      "ref": null,
+      "amount": 690856
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1188\",\n  \"ref\": null,\n  \"amount\": 6908.56\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 1.984123003000036
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1189 | 890.14 + 46.50 | الإجمالي SAR 936.64",
+    "target": {
+      "kind": "invoice",
+      "id": "I1189",
+      "ref": null,
+      "amount": 93664
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1189\",\n  \"ref\": \"890.14 + 46.50\",\n  \"amount\": 936.64\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.6450068799999826
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1189 SAR 675.62 المرجع I1189",
+    "target": {
+      "kind": "payment",
+      "id": "P1189",
+      "ref": "I1189",
+      "amount": 67562
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1189\",\n  \"ref\": \"I1189\",\n  \"amount\": 675.62\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.7910110120000127
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1189 | 890.14 + 46.50 | Total SAR 936.64",
+    "target": {
+      "kind": "invoice",
+      "id": "I1189",
+      "ref": null,
+      "amount": 93664
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1189\",\n  \"ref\": \"I1189\",\n  \"amount\": 936.64\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.7327308900000844
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1189 SAR 675.62 Reference I1189",
+    "target": {
+      "kind": "payment",
+      "id": "P1189",
+      "ref": "I1189",
+      "amount": 67562
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1189\",\n  \"ref\": \"I1189\",\n  \"amount\": 675.62\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.7913541409999425
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1189 | 890.14 + 46.50 | Total SAR 936.64",
+    "target": {
+      "kind": "invoice",
+      "id": "I1189",
+      "ref": null,
+      "amount": 93664
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1189\",\n  \"ref\": \"890.14 + 46.50\",\n  \"amount\": 936.64\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.996886166000081
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1189 SAR 675.62 Référence I1189",
+    "target": {
+      "kind": "payment",
+      "id": "P1189",
+      "ref": "I1189",
+      "amount": 67562
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1189\",\n  \"ref\": \"I1189\",\n  \"amount\": 675.62\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.180773371999976
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1190 | 6962.01 + 54.92 | الإجمالي SAR 7016.93",
+    "target": {
+      "kind": "invoice",
+      "id": "I1190",
+      "ref": null,
+      "amount": 701693
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1190\",\n  \"ref\": \"6962.01 + 54.92\",\n  \"amount\": 7016.93\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 9.25274540800001
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1190 SAR 979.24 المرجع I1190",
+    "target": {
+      "kind": "payment",
+      "id": "P1190",
+      "ref": "I1190",
+      "amount": 97924
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1190\",\n  \"ref\": \"I1190\",\n  \"amount\": 979.24\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.10121631800007
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1190 | 6962.01 + 54.92 | Total SAR 7016.93",
+    "target": {
+      "kind": "invoice",
+      "id": "I1190",
+      "ref": null,
+      "amount": 701693
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1190\",\n  \"ref\": \"6962.01 + 54.92\",\n  \"amount\": 7016.93\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.565959320999923
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1190 SAR 979.24 Reference I1190",
+    "target": {
+      "kind": "payment",
+      "id": "P1190",
+      "ref": "I1190",
+      "amount": 97924
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1190\",\n  \"ref\": \"I1190\",\n  \"amount\": 979.24\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.677987152000014
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1190 | 6962.01 + 54.92 | Total SAR 7016.93",
+    "target": {
+      "kind": "invoice",
+      "id": "I1190",
+      "ref": null,
+      "amount": 701693
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1190\",\n  \"ref\": \"6962.01 + 54.92\",\n  \"amount\": 7016.93\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 8.959766449999961
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1190 SAR 979.24 Référence I1190",
+    "target": {
+      "kind": "payment",
+      "id": "P1190",
+      "ref": "I1190",
+      "amount": 97924
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1190\",\n  \"ref\": \"I1190\",\n  \"amount\": 979.24\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.199618766999947
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1191 | 8582.79 + 38.49 | الإجمالي SAR 8621.28",
+    "target": {
+      "kind": "invoice",
+      "id": "I1191",
+      "ref": null,
+      "amount": 862128
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1191\",\n  \"ref\": \"8582.79 + 38.49\",\n  \"amount\": 8621.28\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.956150326999932
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1191 SAR 7054.78 المرجع I1191",
+    "target": {
+      "kind": "payment",
+      "id": "P1191",
+      "ref": "I1191",
+      "amount": 705478
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1191\",\n  \"ref\": \"I1191\",\n  \"amount\": 7054.78\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.283158831000037
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1191 | 8582.79 + 38.49 | Total SAR 8621.28",
+    "target": {
+      "kind": "invoice",
+      "id": "I1191",
+      "ref": null,
+      "amount": 862128
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1191\",\n  \"ref\": \"8621.28\",\n  \"amount\": 8621.28\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.634040970000001
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1191 SAR 7054.78 Reference I1191",
+    "target": {
+      "kind": "payment",
+      "id": "P1191",
+      "ref": "I1191",
+      "amount": 705478
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1191\",\n  \"ref\": \"I1191\",\n  \"amount\": 7054.78\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.480409085000019
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1191 | 8582.79 + 38.49 | Total SAR 8621.28",
+    "target": {
+      "kind": "invoice",
+      "id": "I1191",
+      "ref": null,
+      "amount": 862128
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1191\",\n  \"ref\": \"8582.79 + 38.49\",\n  \"amount\": 8621.28\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.492734530000007
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1191 SAR 7054.78 Référence I1191",
+    "target": {
+      "kind": "payment",
+      "id": "P1191",
+      "ref": "I1191",
+      "amount": 705478
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1191\",\n  \"ref\": \"I1191\",\n  \"amount\": 7054.78\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.786273010000059
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1192 | 3255.98 + 36.81 | الإجمالي SAR 3292.79",
+    "target": {
+      "kind": "invoice",
+      "id": "I1192",
+      "ref": null,
+      "amount": 329279
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1192\",\n  \"ref\": \"3255.98 + 36.81\",\n  \"amount\": 3292.79\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 8.491511533999983
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1192 SAR 1044.02",
+    "target": {
+      "kind": "payment",
+      "id": "P1192",
+      "ref": null,
+      "amount": 104402
+    },
+    "raw": "{\n  \"kind\": \"payment\",\n  \"id\": \"P1192\",\n  \"ref\": null,\n  \"amount\": 1044.02\n}",
+    "exact": false,
+    "fields": {
+      "kind": true,
+      "id": true,
+      "ref": true,
+      "amount": false
+    },
+    "seconds": 3.3628746220000494
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1192 | 3255.98 + 36.81 | Total SAR 3292.79",
+    "target": {
+      "kind": "invoice",
+      "id": "I1192",
+      "ref": null,
+      "amount": 329279
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1192\",\n  \"ref\": \"3292.79\",\n  \"amount\": 3292.79\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.682390195000039
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1192 SAR 1044.02",
+    "target": {
+      "kind": "payment",
+      "id": "P1192",
+      "ref": null,
+      "amount": 104402
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1192\",\n  \"ref\": null,\n  \"amount\": 1044.02\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.699804550000067
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1192 | 3255.98 + 36.81 | Total SAR 3292.79",
+    "target": {
+      "kind": "invoice",
+      "id": "I1192",
+      "ref": null,
+      "amount": 329279
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1192\",\n  \"ref\": \"3292.79\",\n  \"amount\": 3292.79\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.7606998349999685
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1192 SAR 1044.02",
+    "target": {
+      "kind": "payment",
+      "id": "P1192",
+      "ref": null,
+      "amount": 104402
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1192\",\n  \"ref\": null,\n  \"amount\": 1044.02\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 9.525861118999956
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1193 | 1546.11 + 4.01 | الإجمالي SAR 1550.12",
+    "target": {
+      "kind": "invoice",
+      "id": "I1193",
+      "ref": null,
+      "amount": 155012
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1193\",\n  \"ref\": \"1546.11 + 4.01\",\n  \"amount\": 1550.12\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.622730727999965
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1193 SAR 121.15 المرجع I1193",
+    "target": {
+      "kind": "payment",
+      "id": "P1193",
+      "ref": "I1193",
+      "amount": 12115
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1193\",\n  \"ref\": \"I1193\",\n  \"amount\": 121.15\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.5009758120000924
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1193 | 1546.11 + 4.01 | Total SAR 1550.12",
+    "target": {
+      "kind": "invoice",
+      "id": "I1193",
+      "ref": null,
+      "amount": 155012
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1193\",\n  \"ref\": \"1546.11 + 4.01\",\n  \"amount\": 1550.12\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.8725293269999383
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1193 SAR 121.15 Reference I1193",
+    "target": {
+      "kind": "payment",
+      "id": "P1193",
+      "ref": "I1193",
+      "amount": 12115
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1193\",\n  \"ref\": \"I1193\",\n  \"amount\": 121.15\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.076268682000091
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1193 | 1546.11 + 4.01 | Total SAR 1550.12",
+    "target": {
+      "kind": "invoice",
+      "id": "I1193",
+      "ref": null,
+      "amount": 155012
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1193\",\n  \"ref\": \"1546.11 + 4.01\",\n  \"amount\": 1550.12\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.697687193999855
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1193 SAR 121.15 Référence I1193",
+    "target": {
+      "kind": "payment",
+      "id": "P1193",
+      "ref": "I1193",
+      "amount": 12115
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1193\",\n  \"ref\": \"I1193\",\n  \"amount\": 121.15\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.400751631000048
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1194 | 2568.36 + 77.85 | الإجمالي SAR 2646.21",
+    "target": {
+      "kind": "invoice",
+      "id": "I1194",
+      "ref": null,
+      "amount": 264621
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1194\",\n  \"ref\": \"2568.36 + 77.85\",\n  \"amount\": 2646.21\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.604661000000078
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1194 SAR 1602.42 المرجع I1194",
+    "target": {
+      "kind": "payment",
+      "id": "P1194",
+      "ref": "I1194",
+      "amount": 160242
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1194\",\n  \"ref\": \"I1194\",\n  \"amount\": 1602.42\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.427742869999975
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1194 | 2568.36 + 77.85 | Total SAR 2646.21",
+    "target": {
+      "kind": "invoice",
+      "id": "I1194",
+      "ref": null,
+      "amount": 264621
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1194\",\n  \"ref\": \"2646.21\",\n  \"amount\": 2646.21\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.6108569479999915
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1194 SAR 1602.42 Reference I1194",
+    "target": {
+      "kind": "payment",
+      "id": "P1194",
+      "ref": "I1194",
+      "amount": 160242
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1194\",\n  \"ref\": \"I1194\",\n  \"amount\": 1602.42\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.349170819999927
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1194 | 2568.36 + 77.85 | Total SAR 2646.21",
+    "target": {
+      "kind": "invoice",
+      "id": "I1194",
+      "ref": null,
+      "amount": 264621
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1194\",\n  \"ref\": \"2568.36 + 77.85\",\n  \"amount\": 2646.21\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.00064673299994
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1194 SAR 1602.42 Référence I1194",
+    "target": {
+      "kind": "payment",
+      "id": "P1194",
+      "ref": "I1194",
+      "amount": 160242
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1194\",\n  \"ref\": \"I1194\",\n  \"amount\": 1602.42\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.28565700199988
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1195 | 8911.14 + 11.94 | الإجمالي SAR 8923.08",
+    "target": {
+      "kind": "invoice",
+      "id": "I1195",
+      "ref": null,
+      "amount": 892308
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1195\",\n  \"ref\": \"8911.14 + 11.94\",\n  \"amount\": 8923.08\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.1859540489999745
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1195 SAR 4775.39 المرجع I1195",
+    "target": {
+      "kind": "payment",
+      "id": "P1195",
+      "ref": "I1195",
+      "amount": 477539
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1195\",\n  \"ref\": \"I1195\",\n  \"amount\": 4775.39\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.800035201000128
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1195 | 8911.14 + 11.94 | Total SAR 8923.08",
+    "target": {
+      "kind": "invoice",
+      "id": "I1195",
+      "ref": null,
+      "amount": 892308
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1195\",\n  \"ref\": \"8911.14 + 11.94\",\n  \"amount\": 8923.08\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 7.337834282999893
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1195 SAR 4775.39 Reference I1195",
+    "target": {
+      "kind": "payment",
+      "id": "P1195",
+      "ref": "I1195",
+      "amount": 477539
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1195\",\n  \"ref\": \"I1195\",\n  \"amount\": 4775.39\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.529264016999832
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1195 | 8911.14 + 11.94 | Total SAR 8923.08",
+    "target": {
+      "kind": "invoice",
+      "id": "I1195",
+      "ref": null,
+      "amount": 892308
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1195\",\n  \"ref\": \"8911.14 + 11.94\",\n  \"amount\": 8923.08\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.110792627999899
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1195 SAR 4775.39 Référence I1195",
+    "target": {
+      "kind": "payment",
+      "id": "P1195",
+      "ref": "I1195",
+      "amount": 477539
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1195\",\n  \"ref\": \"I1195\",\n  \"amount\": 4775.39\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.435208892999981
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1196 | 4346.72 + 94.32 | الإجمالي SAR 4441.04",
+    "target": {
+      "kind": "invoice",
+      "id": "I1196",
+      "ref": null,
+      "amount": 444104
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1196\",\n  \"ref\": \"4346.72 + 94.32\",\n  \"amount\": 4441.04\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.997466922000058
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1196 SAR 1019.41",
+    "target": {
+      "kind": "payment",
+      "id": "P1196",
+      "ref": null,
+      "amount": 101941
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1196\",\n  \"ref\": null,\n  \"amount\": 1019.41\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.494959793000135
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1196 | 4346.72 + 94.32 | Total SAR 4441.04",
+    "target": {
+      "kind": "invoice",
+      "id": "I1196",
+      "ref": null,
+      "amount": 444104
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1196\",\n  \"ref\": \"4441.04\",\n  \"amount\": 4441.04\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.9598373090000223
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1196 SAR 1019.41",
+    "target": {
+      "kind": "payment",
+      "id": "P1196",
+      "ref": null,
+      "amount": 101941
+    },
+    "raw": "{\n  \"kind\": \"payment\",\n  \"id\": \"P1196\",\n  \"ref\": null,\n  \"amount\": 1019.41\n}",
+    "exact": false,
+    "fields": {
+      "kind": true,
+      "id": true,
+      "ref": true,
+      "amount": false
+    },
+    "seconds": 2.4679031470000155
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1196 | 4346.72 + 94.32 | Total SAR 4441.04",
+    "target": {
+      "kind": "invoice",
+      "id": "I1196",
+      "ref": null,
+      "amount": 444104
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1196\",\n  \"ref\": \"4346.72 + 94.32\",\n  \"amount\": 4441.04\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.287782950999826
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1196 SAR 1019.41",
+    "target": {
+      "kind": "payment",
+      "id": "P1196",
+      "ref": null,
+      "amount": 101941
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1196\",\n  \"ref\": null,\n  \"amount\": 1019.41\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.378899219999994
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1197 | 7533.40 + 62.92 | الإجمالي SAR 7596.32",
+    "target": {
+      "kind": "invoice",
+      "id": "I1197",
+      "ref": null,
+      "amount": 759632
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1197\",\n  \"ref\": \"7533.40 + 62.92\",\n  \"amount\": 7596.32\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.791187911999941
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1197 SAR 5183.93 المرجع I1197",
+    "target": {
+      "kind": "payment",
+      "id": "P1197",
+      "ref": "I1197",
+      "amount": 518393
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1197\",\n  \"ref\": \"I1197\",\n  \"amount\": 5183.93\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.424079724999956
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1197 | 7533.40 + 62.92 | Total SAR 7596.32",
+    "target": {
+      "kind": "invoice",
+      "id": "I1197",
+      "ref": null,
+      "amount": 759632
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1197\",\n  \"ref\": \"7533.40 + 62.92\",\n  \"amount\": 7596.32\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.8087824909998744
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1197 SAR 5183.93 Reference I1197",
+    "target": {
+      "kind": "payment",
+      "id": "P1197",
+      "ref": "I1197",
+      "amount": 518393
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1197\",\n  \"ref\": \"I1197\",\n  \"amount\": 5183.93\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.201664282000138
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1197 | 7533.40 + 62.92 | Total SAR 7596.32",
+    "target": {
+      "kind": "invoice",
+      "id": "I1197",
+      "ref": null,
+      "amount": 759632
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1197\",\n  \"ref\": \"7533.40 + 62.92\",\n  \"amount\": 7596.32\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.362924934000148
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1197 SAR 5183.93 Référence I1197",
+    "target": {
+      "kind": "payment",
+      "id": "P1197",
+      "ref": "I1197",
+      "amount": 518393
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1197\",\n  \"ref\": \"I1197\",\n  \"amount\": 5183.93\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.641984461999982
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1198 | 4191.66 + 39.98 | الإجمالي SAR 4231.64",
+    "target": {
+      "kind": "invoice",
+      "id": "I1198",
+      "ref": null,
+      "amount": 423164
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1198\",\n  \"ref\": \"4191.66 + 39.98\",\n  \"amount\": 4231.64\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.879523031999952
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1198 SAR 773.70 المرجع I1198",
+    "target": {
+      "kind": "payment",
+      "id": "P1198",
+      "ref": "I1198",
+      "amount": 77370
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1198\",\n  \"ref\": \"I1198\",\n  \"amount\": 773.70\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 2.9672933270001067
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1198 | 4191.66 + 39.98 | Total SAR 4231.64",
+    "target": {
+      "kind": "invoice",
+      "id": "I1198",
+      "ref": null,
+      "amount": 423164
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1198\",\n  \"ref\": \"4231.64\",\n  \"amount\": 4231.64\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.008398218999901
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1198 SAR 773.70 Reference I1198",
+    "target": {
+      "kind": "payment",
+      "id": "P1198",
+      "ref": "I1198",
+      "amount": 77370
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1198\",\n  \"ref\": \"I1198\",\n  \"amount\": 773.70\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.637746201000027
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1198 | 4191.66 + 39.98 | Total SAR 4231.64",
+    "target": {
+      "kind": "invoice",
+      "id": "I1198",
+      "ref": null,
+      "amount": 423164
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1198\",\n  \"ref\": \"4191.66 + 39.98\",\n  \"amount\": 4231.64\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 6.99470189900012
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1198 SAR 773.70 Référence I1198",
+    "target": {
+      "kind": "payment",
+      "id": "P1198",
+      "ref": "I1198",
+      "amount": 77370
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1198\",\n  \"ref\": \"I1198\",\n  \"amount\": 773.70\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 7.25436974299987
+  },
+  {
+    "lang": "AR",
+    "document": "فاتورة I1199 | 6880.26 + 0.91 | الإجمالي SAR 6881.17",
+    "target": {
+      "kind": "invoice",
+      "id": "I1199",
+      "ref": null,
+      "amount": 688117
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1199\",\n  \"ref\": \"6880.26 + 0.91\",\n  \"amount\": 6881.17\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 5.79378250700006
+  },
+  {
+    "lang": "AR",
+    "document": "سداد P1199 SAR 1117.65 المرجع I1199",
+    "target": {
+      "kind": "payment",
+      "id": "P1199",
+      "ref": "I1199",
+      "amount": 111765
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1199\",\n  \"ref\": \"I1199\",\n  \"amount\": 1117.65\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.099027239999941
+  },
+  {
+    "lang": "EN",
+    "document": "Invoice I1199 | 6880.26 + 0.91 | Total SAR 6881.17",
+    "target": {
+      "kind": "invoice",
+      "id": "I1199",
+      "ref": null,
+      "amount": 688117
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1199\",\n  \"ref\": \"6880.26 + 0.91\",\n  \"amount\": 6881.17\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.3245953890000237
+  },
+  {
+    "lang": "EN",
+    "document": "Payment P1199 SAR 1117.65 Reference I1199",
+    "target": {
+      "kind": "payment",
+      "id": "P1199",
+      "ref": "I1199",
+      "amount": 111765
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1199\",\n  \"ref\": \"I1199\",\n  \"amount\": 1117.65\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.4710800059999656
+  },
+  {
+    "lang": "FR",
+    "document": "Facture I1199 | 6880.26 + 0.91 | Total SAR 6881.17",
+    "target": {
+      "kind": "invoice",
+      "id": "I1199",
+      "ref": null,
+      "amount": 688117
+    },
+    "raw": "```json\n{\n  \"kind\": \"invoice\",\n  \"id\": \"I1199\",\n  \"ref\": \"6880.26 + 0.91\",\n  \"amount\": 6881.17\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 4.448707304000209
+  },
+  {
+    "lang": "FR",
+    "document": "Paiement P1199 SAR 1117.65 Référence I1199",
+    "target": {
+      "kind": "payment",
+      "id": "P1199",
+      "ref": "I1199",
+      "amount": 111765
+    },
+    "raw": "```json\n{\n  \"kind\": \"payment\",\n  \"id\": \"P1199\",\n  \"ref\": \"I1199\",\n  \"amount\": 1117.65\n}\n```",
+    "exact": false,
+    "fields": {
+      "kind": false,
+      "id": false,
+      "ref": false,
+      "amount": false
+    },
+    "seconds": 3.897116343000107
+  }
+]

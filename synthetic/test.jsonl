@@ -1,0 +1,180 @@
+{"document": "فاتورة I1170 | 4040.06 + 94.47 | الإجمالي SAR 4134.53", "target": {"kind": "invoice", "id": "I1170", "ref": null, "amount": 413453}}
+{"document": "سداد P1170 SAR 996.57 المرجع I1170", "target": {"kind": "payment", "id": "P1170", "ref": "I1170", "amount": 99657}}
+{"document": "Invoice I1170 | 4040.06 + 94.47 | Total SAR 4134.53", "target": {"kind": "invoice", "id": "I1170", "ref": null, "amount": 413453}}
+{"document": "Payment P1170 SAR 996.57 Reference I1170", "target": {"kind": "payment", "id": "P1170", "ref": "I1170", "amount": 99657}}
+{"document": "Facture I1170 | 4040.06 + 94.47 | Total SAR 4134.53", "target": {"kind": "invoice", "id": "I1170", "ref": null, "amount": 413453}}
+{"document": "Paiement P1170 SAR 996.57 Référence I1170", "target": {"kind": "payment", "id": "P1170", "ref": "I1170", "amount": 99657}}
+{"document": "فاتورة I1171 | 2671.95 + 7.28 | الإجمالي SAR 2679.23", "target": {"kind": "invoice", "id": "I1171", "ref": null, "amount": 267923}}
+{"document": "سداد P1171 SAR 2286.20 المرجع I1171", "target": {"kind": "payment", "id": "P1171", "ref": "I1171", "amount": 228620}}
+{"document": "Invoice I1171 | 2671.95 + 7.28 | Total SAR 2679.23", "target": {"kind": "invoice", "id": "I1171", "ref": null, "amount": 267923}}
+{"document": "Payment P1171 SAR 2286.20 Reference I1171", "target": {"kind": "payment", "id": "P1171", "ref": "I1171", "amount": 228620}}
+{"document": "Facture I1171 | 2671.95 + 7.28 | Total SAR 2679.23", "target": {"kind": "invoice", "id": "I1171", "ref": null, "amount": 267923}}
+{"document": "Paiement P1171 SAR 2286.20 Référence I1171", "target": {"kind": "payment", "id": "P1171", "ref": "I1171", "amount": 228620}}
+{"document": "فاتورة I1172 | 18.73 + 85.19 | الإجمالي SAR 103.92", "target": {"kind": "invoice", "id": "I1172", "ref": null, "amount": 10392}}
+{"document": "سداد P1172 SAR 16.52", "target": {"kind": "payment", "id": "P1172", "ref": null, "amount": 1652}}
+{"document": "Invoice I1172 | 18.73 + 85.19 | Total SAR 103.92", "target": {"kind": "invoice", "id": "I1172", "ref": null, "amount": 10392}}
+{"document": "Payment P1172 SAR 16.52", "target": {"kind": "payment", "id": "P1172", "ref": null, "amount": 1652}}
+{"document": "Facture I1172 | 18.73 + 85.19 | Total SAR 103.92", "target": {"kind": "invoice", "id": "I1172", "ref": null, "amount": 10392}}
+{"document": "Paiement P1172 SAR 16.52", "target": {"kind": "payment", "id": "P1172", "ref": null, "amount": 1652}}
+{"document": "فاتورة I1173 | 5647.07 + 32.29 | الإجمالي SAR 5679.36", "target": {"kind": "invoice", "id": "I1173", "ref": null, "amount": 567936}}
+{"document": "سداد P1173 SAR 3819.14 المرجع I1173", "target": {"kind": "payment", "id": "P1173", "ref": "I1173", "amount": 381914}}
+{"document": "Invoice I1173 | 5647.07 + 32.29 | Total SAR 5679.36", "target": {"kind": "invoice", "id": "I1173", "ref": null, "amount": 567936}}
+{"document": "Payment P1173 SAR 3819.14 Reference I1173", "target": {"kind": "payment", "id": "P1173", "ref": "I1173", "amount": 381914}}
+{"document": "Facture I1173 | 5647.07 + 32.29 | Total SAR 5679.36", "target": {"kind": "invoice", "id": "I1173", "ref": null, "amount": 567936}}
+{"document": "Paiement P1173 SAR 3819.14 Référence I1173", "target": {"kind": "payment", "id": "P1173", "ref": "I1173", "amount": 381914}}
+{"document": "فاتورة I1174 | 4523.48 + 11.47 | الإجمالي SAR 4534.95", "target": {"kind": "invoice", "id": "I1174", "ref": null, "amount": 453495}}
+{"document": "سداد P1174 SAR 3482.52 المرجع I1174", "target": {"kind": "payment", "id": "P1174", "ref": "I1174", "amount": 348252}}
+{"document": "Invoice I1174 | 4523.48 + 11.47 | Total SAR 4534.95", "target": {"kind": "invoice", "id": "I1174", "ref": null, "amount": 453495}}
+{"document": "Payment P1174 SAR 3482.52 Reference I1174", "target": {"kind": "payment", "id": "P1174", "ref": "I1174", "amount": 348252}}
+{"document": "Facture I1174 | 4523.48 + 11.47 | Total SAR 4534.95", "target": {"kind": "invoice", "id": "I1174", "ref": null, "amount": 453495}}
+{"document": "Paiement P1174 SAR 3482.52 Référence I1174", "target": {"kind": "payment", "id": "P1174", "ref": "I1174", "amount": 348252}}
+{"document": "فاتورة I1175 | 3463.39 + 51.44 | الإجمالي SAR 3514.83", "target": {"kind": "invoice", "id": "I1175", "ref": null, "amount": 351483}}
+{"document": "سداد P1175 SAR 653.40 المرجع I1175", "target": {"kind": "payment", "id": "P1175", "ref": "I1175", "amount": 65340}}
+{"document": "Invoice I1175 | 3463.39 + 51.44 | Total SAR 3514.83", "target": {"kind": "invoice", "id": "I1175", "ref": null, "amount": 351483}}
+{"document": "Payment P1175 SAR 653.40 Reference I1175", "target": {"kind": "payment", "id": "P1175", "ref": "I1175", "amount": 65340}}
+{"document": "Facture I1175 | 3463.39 + 51.44 | Total SAR 3514.83", "target": {"kind": "invoice", "id": "I1175", "ref": null, "amount": 351483}}
+{"document": "Paiement P1175 SAR 653.40 Référence I1175", "target": {"kind": "payment", "id": "P1175", "ref": "I1175", "amount": 65340}}
+{"document": "فاتورة I1176 | 7548.17 + 49.21 | الإجمالي SAR 7597.38", "target": {"kind": "invoice", "id": "I1176", "ref": null, "amount": 759738}}
+{"document": "سداد P1176 SAR 5317.57", "target": {"kind": "payment", "id": "P1176", "ref": null, "amount": 531757}}
+{"document": "Invoice I1176 | 7548.17 + 49.21 | Total SAR 7597.38", "target": {"kind": "invoice", "id": "I1176", "ref": null, "amount": 759738}}
+{"document": "Payment P1176 SAR 5317.57", "target": {"kind": "payment", "id": "P1176", "ref": null, "amount": 531757}}
+{"document": "Facture I1176 | 7548.17 + 49.21 | Total SAR 7597.38", "target": {"kind": "invoice", "id": "I1176", "ref": null, "amount": 759738}}
+{"document": "Paiement P1176 SAR 5317.57", "target": {"kind": "payment", "id": "P1176", "ref": null, "amount": 531757}}
+{"document": "فاتورة I1177 | 3244.08 + 66.92 | الإجمالي SAR 3311.00", "target": {"kind": "invoice", "id": "I1177", "ref": null, "amount": 331100}}
+{"document": "سداد P1177 SAR 1710.14 المرجع I1177", "target": {"kind": "payment", "id": "P1177", "ref": "I1177", "amount": 171014}}
+{"document": "Invoice I1177 | 3244.08 + 66.92 | Total SAR 3311.00", "target": {"kind": "invoice", "id": "I1177", "ref": null, "amount": 331100}}
+{"document": "Payment P1177 SAR 1710.14 Reference I1177", "target": {"kind": "payment", "id": "P1177", "ref": "I1177", "amount": 171014}}
+{"document": "Facture I1177 | 3244.08 + 66.92 | Total SAR 3311.00", "target": {"kind": "invoice", "id": "I1177", "ref": null, "amount": 331100}}
+{"document": "Paiement P1177 SAR 1710.14 Référence I1177", "target": {"kind": "payment", "id": "P1177", "ref": "I1177", "amount": 171014}}
+{"document": "فاتورة I1178 | 4220.47 + 48.45 | الإجمالي SAR 4268.92", "target": {"kind": "invoice", "id": "I1178", "ref": null, "amount": 426892}}
+{"document": "سداد P1178 SAR 2906.72 المرجع I1178", "target": {"kind": "payment", "id": "P1178", "ref": "I1178", "amount": 290672}}
+{"document": "Invoice I1178 | 4220.47 + 48.45 | Total SAR 4268.92", "target": {"kind": "invoice", "id": "I1178", "ref": null, "amount": 426892}}
+{"document": "Payment P1178 SAR 2906.72 Reference I1178", "target": {"kind": "payment", "id": "P1178", "ref": "I1178", "amount": 290672}}
+{"document": "Facture I1178 | 4220.47 + 48.45 | Total SAR 4268.92", "target": {"kind": "invoice", "id": "I1178", "ref": null, "amount": 426892}}
+{"document": "Paiement P1178 SAR 2906.72 Référence I1178", "target": {"kind": "payment", "id": "P1178", "ref": "I1178", "amount": 290672}}
+{"document": "فاتورة I1179 | 1335.70 + 31.44 | الإجمالي SAR 1367.14", "target": {"kind": "invoice", "id": "I1179", "ref": null, "amount": 136714}}
+{"document": "سداد P1179 SAR 1102.18 المرجع I1179", "target": {"kind": "payment", "id": "P1179", "ref": "I1179", "amount": 110218}}
+{"document": "Invoice I1179 | 1335.70 + 31.44 | Total SAR 1367.14", "target": {"kind": "invoice", "id": "I1179", "ref": null, "amount": 136714}}
+{"document": "Payment P1179 SAR 1102.18 Reference I1179", "target": {"kind": "payment", "id": "P1179", "ref": "I1179", "amount": 110218}}
+{"document": "Facture I1179 | 1335.70 + 31.44 | Total SAR 1367.14", "target": {"kind": "invoice", "id": "I1179", "ref": null, "amount": 136714}}
+{"document": "Paiement P1179 SAR 1102.18 Référence I1179", "target": {"kind": "payment", "id": "P1179", "ref": "I1179", "amount": 110218}}
+{"document": "فاتورة I1180 | 6973.29 + 62.12 | الإجمالي SAR 7035.41", "target": {"kind": "invoice", "id": "I1180", "ref": null, "amount": 703541}}
+{"document": "سداد P1180 SAR 1824.81", "target": {"kind": "payment", "id": "P1180", "ref": null, "amount": 182481}}
+{"document": "Invoice I1180 | 6973.29 + 62.12 | Total SAR 7035.41", "target": {"kind": "invoice", "id": "I1180", "ref": null, "amount": 703541}}
+{"document": "Payment P1180 SAR 1824.81", "target": {"kind": "payment", "id": "P1180", "ref": null, "amount": 182481}}
+{"document": "Facture I1180 | 6973.29 + 62.12 | Total SAR 7035.41", "target": {"kind": "invoice", "id": "I1180", "ref": null, "amount": 703541}}
+{"document": "Paiement P1180 SAR 1824.81", "target": {"kind": "payment", "id": "P1180", "ref": null, "amount": 182481}}
+{"document": "فاتورة I1181 | 6455.14 + 93.25 | الإجمالي SAR 6548.39", "target": {"kind": "invoice", "id": "I1181", "ref": null, "amount": 654839}}
+{"document": "سداد P1181 SAR 3155.69 المرجع I1181", "target": {"kind": "payment", "id": "P1181", "ref": "I1181", "amount": 315569}}
+{"document": "Invoice I1181 | 6455.14 + 93.25 | Total SAR 6548.39", "target": {"kind": "invoice", "id": "I1181", "ref": null, "amount": 654839}}
+{"document": "Payment P1181 SAR 3155.69 Reference I1181", "target": {"kind": "payment", "id": "P1181", "ref": "I1181", "amount": 315569}}
+{"document": "Facture I1181 | 6455.14 + 93.25 | Total SAR 6548.39", "target": {"kind": "invoice", "id": "I1181", "ref": null, "amount": 654839}}
+{"document": "Paiement P1181 SAR 3155.69 Référence I1181", "target": {"kind": "payment", "id": "P1181", "ref": "I1181", "amount": 315569}}
+{"document": "فاتورة I1182 | 4259.00 + 89.78 | الإجمالي SAR 4348.78", "target": {"kind": "invoice", "id": "I1182", "ref": null, "amount": 434878}}
+{"document": "سداد P1182 SAR 2.13 المرجع I1182", "target": {"kind": "payment", "id": "P1182", "ref": "I1182", "amount": 213}}
+{"document": "Invoice I1182 | 4259.00 + 89.78 | Total SAR 4348.78", "target": {"kind": "invoice", "id": "I1182", "ref": null, "amount": 434878}}
+{"document": "Payment P1182 SAR 2.13 Reference I1182", "target": {"kind": "payment", "id": "P1182", "ref": "I1182", "amount": 213}}
+{"document": "Facture I1182 | 4259.00 + 89.78 | Total SAR 4348.78", "target": {"kind": "invoice", "id": "I1182", "ref": null, "amount": 434878}}
+{"document": "Paiement P1182 SAR 2.13 Référence I1182", "target": {"kind": "payment", "id": "P1182", "ref": "I1182", "amount": 213}}
+{"document": "فاتورة I1183 | 3187.35 + 47.01 | الإجمالي SAR 3234.36", "target": {"kind": "invoice", "id": "I1183", "ref": null, "amount": 323436}}
+{"document": "سداد P1183 SAR 1101.97 المرجع I1183", "target": {"kind": "payment", "id": "P1183", "ref": "I1183", "amount": 110197}}
+{"document": "Invoice I1183 | 3187.35 + 47.01 | Total SAR 3234.36", "target": {"kind": "invoice", "id": "I1183", "ref": null, "amount": 323436}}
+{"document": "Payment P1183 SAR 1101.97 Reference I1183", "target": {"kind": "payment", "id": "P1183", "ref": "I1183", "amount": 110197}}
+{"document": "Facture I1183 | 3187.35 + 47.01 | Total SAR 3234.36", "target": {"kind": "invoice", "id": "I1183", "ref": null, "amount": 323436}}
+{"document": "Paiement P1183 SAR 1101.97 Référence I1183", "target": {"kind": "payment", "id": "P1183", "ref": "I1183", "amount": 110197}}
+{"document": "فاتورة I1184 | 4508.70 + 95.03 | الإجمالي SAR 4603.73", "target": {"kind": "invoice", "id": "I1184", "ref": null, "amount": 460373}}
+{"document": "سداد P1184 SAR 3180.66", "target": {"kind": "payment", "id": "P1184", "ref": null, "amount": 318066}}
+{"document": "Invoice I1184 | 4508.70 + 95.03 | Total SAR 4603.73", "target": {"kind": "invoice", "id": "I1184", "ref": null, "amount": 460373}}
+{"document": "Payment P1184 SAR 3180.66", "target": {"kind": "payment", "id": "P1184", "ref": null, "amount": 318066}}
+{"document": "Facture I1184 | 4508.70 + 95.03 | Total SAR 4603.73", "target": {"kind": "invoice", "id": "I1184", "ref": null, "amount": 460373}}
+{"document": "Paiement P1184 SAR 3180.66", "target": {"kind": "payment", "id": "P1184", "ref": null, "amount": 318066}}
+{"document": "فاتورة I1185 | 6866.08 + 52.80 | الإجمالي SAR 6918.88", "target": {"kind": "invoice", "id": "I1185", "ref": null, "amount": 691888}}
+{"document": "سداد P1185 SAR 4875.76 المرجع I1185", "target": {"kind": "payment", "id": "P1185", "ref": "I1185", "amount": 487576}}
+{"document": "Invoice I1185 | 6866.08 + 52.80 | Total SAR 6918.88", "target": {"kind": "invoice", "id": "I1185", "ref": null, "amount": 691888}}
+{"document": "Payment P1185 SAR 4875.76 Reference I1185", "target": {"kind": "payment", "id": "P1185", "ref": "I1185", "amount": 487576}}
+{"document": "Facture I1185 | 6866.08 + 52.80 | Total SAR 6918.88", "target": {"kind": "invoice", "id": "I1185", "ref": null, "amount": 691888}}
+{"document": "Paiement P1185 SAR 4875.76 Référence I1185", "target": {"kind": "payment", "id": "P1185", "ref": "I1185", "amount": 487576}}
+{"document": "فاتورة I1186 | 4633.46 + 72.45 | الإجمالي SAR 4705.91", "target": {"kind": "invoice", "id": "I1186", "ref": null, "amount": 470591}}
+{"document": "سداد P1186 SAR 3542.24 المرجع I1186", "target": {"kind": "payment", "id": "P1186", "ref": "I1186", "amount": 354224}}
+{"document": "Invoice I1186 | 4633.46 + 72.45 | Total SAR 4705.91", "target": {"kind": "invoice", "id": "I1186", "ref": null, "amount": 470591}}
+{"document": "Payment P1186 SAR 3542.24 Reference I1186", "target": {"kind": "payment", "id": "P1186", "ref": "I1186", "amount": 354224}}
+{"document": "Facture I1186 | 4633.46 + 72.45 | Total SAR 4705.91", "target": {"kind": "invoice", "id": "I1186", "ref": null, "amount": 470591}}
+{"document": "Paiement P1186 SAR 3542.24 Référence I1186", "target": {"kind": "payment", "id": "P1186", "ref": "I1186", "amount": 354224}}
+{"document": "فاتورة I1187 | 2241.82 + 83.76 | الإجمالي SAR 2325.58", "target": {"kind": "invoice", "id": "I1187", "ref": null, "amount": 232558}}
+{"document": "سداد P1187 SAR 1240.43 المرجع I1187", "target": {"kind": "payment", "id": "P1187", "ref": "I1187", "amount": 124043}}
+{"document": "Invoice I1187 | 2241.82 + 83.76 | Total SAR 2325.58", "target": {"kind": "invoice", "id": "I1187", "ref": null, "amount": 232558}}
+{"document": "Payment P1187 SAR 1240.43 Reference I1187", "target": {"kind": "payment", "id": "P1187", "ref": "I1187", "amount": 124043}}
+{"document": "Facture I1187 | 2241.82 + 83.76 | Total SAR 2325.58", "target": {"kind": "invoice", "id": "I1187", "ref": null, "amount": 232558}}
+{"document": "Paiement P1187 SAR 1240.43 Référence I1187", "target": {"kind": "payment", "id": "P1187", "ref": "I1187", "amount": 124043}}
+{"document": "فاتورة I1188 | 8323.91 + 27.81 | الإجمالي SAR 8351.72", "target": {"kind": "invoice", "id": "I1188", "ref": null, "amount": 835172}}
+{"document": "سداد P1188 SAR 6908.56", "target": {"kind": "payment", "id": "P1188", "ref": null, "amount": 690856}}
+{"document": "Invoice I1188 | 8323.91 + 27.81 | Total SAR 8351.72", "target": {"kind": "invoice", "id": "I1188", "ref": null, "amount": 835172}}
+{"document": "Payment P1188 SAR 6908.56", "target": {"kind": "payment", "id": "P1188", "ref": null, "amount": 690856}}
+{"document": "Facture I1188 | 8323.91 + 27.81 | Total SAR 8351.72", "target": {"kind": "invoice", "id": "I1188", "ref": null, "amount": 835172}}
+{"document": "Paiement P1188 SAR 6908.56", "target": {"kind": "payment", "id": "P1188", "ref": null, "amount": 690856}}
+{"document": "فاتورة I1189 | 890.14 + 46.50 | الإجمالي SAR 936.64", "target": {"kind": "invoice", "id": "I1189", "ref": null, "amount": 93664}}
+{"document": "سداد P1189 SAR 675.62 المرجع I1189", "target": {"kind": "payment", "id": "P1189", "ref": "I1189", "amount": 67562}}
+{"document": "Invoice I1189 | 890.14 + 46.50 | Total SAR 936.64", "target": {"kind": "invoice", "id": "I1189", "ref": null, "amount": 93664}}
+{"document": "Payment P1189 SAR 675.62 Reference I1189", "target": {"kind": "payment", "id": "P1189", "ref": "I1189", "amount": 67562}}
+{"document": "Facture I1189 | 890.14 + 46.50 | Total SAR 936.64", "target": {"kind": "invoice", "id": "I1189", "ref": null, "amount": 93664}}
+{"document": "Paiement P1189 SAR 675.62 Référence I1189", "target": {"kind": "payment", "id": "P1189", "ref": "I1189", "amount": 67562}}
+{"document": "فاتورة I1190 | 6962.01 + 54.92 | الإجمالي SAR 7016.93", "target": {"kind": "invoice", "id": "I1190", "ref": null, "amount": 701693}}
+{"document": "سداد P1190 SAR 979.24 المرجع I1190", "target": {"kind": "payment", "id": "P1190", "ref": "I1190", "amount": 97924}}
+{"document": "Invoice I1190 | 6962.01 + 54.92 | Total SAR 7016.93", "target": {"kind": "invoice", "id": "I1190", "ref": null, "amount": 701693}}
+{"document": "Payment P1190 SAR 979.24 Reference I1190", "target": {"kind": "payment", "id": "P1190", "ref": "I1190", "amount": 97924}}
+{"document": "Facture I1190 | 6962.01 + 54.92 | Total SAR 7016.93", "target": {"kind": "invoice", "id": "I1190", "ref": null, "amount": 701693}}
+{"document": "Paiement P1190 SAR 979.24 Référence I1190", "target": {"kind": "payment", "id": "P1190", "ref": "I1190", "amount": 97924}}
+{"document": "فاتورة I1191 | 8582.79 + 38.49 | الإجمالي SAR 8621.28", "target": {"kind": "invoice", "id": "I1191", "ref": null, "amount": 862128}}
+{"document": "سداد P1191 SAR 7054.78 المرجع I1191", "target": {"kind": "payment", "id": "P1191", "ref": "I1191", "amount": 705478}}
+{"document": "Invoice I1191 | 8582.79 + 38.49 | Total SAR 8621.28", "target": {"kind": "invoice", "id": "I1191", "ref": null, "amount": 862128}}
+{"document": "Payment P1191 SAR 7054.78 Reference I1191", "target": {"kind": "payment", "id": "P1191", "ref": "I1191", "amount": 705478}}
+{"document": "Facture I1191 | 8582.79 + 38.49 | Total SAR 8621.28", "target": {"kind": "invoice", "id": "I1191", "ref": null, "amount": 862128}}
+{"document": "Paiement P1191 SAR 7054.78 Référence I1191", "target": {"kind": "payment", "id": "P1191", "ref": "I1191", "amount": 705478}}
+{"document": "فاتورة I1192 | 3255.98 + 36.81 | الإجمالي SAR 3292.79", "target": {"kind": "invoice", "id": "I1192", "ref": null, "amount": 329279}}
+{"document": "سداد P1192 SAR 1044.02", "target": {"kind": "payment", "id": "P1192", "ref": null, "amount": 104402}}
+{"document": "Invoice I1192 | 3255.98 + 36.81 | Total SAR 3292.79", "target": {"kind": "invoice", "id": "I1192", "ref": null, "amount": 329279}}
+{"document": "Payment P1192 SAR 1044.02", "target": {"kind": "payment", "id": "P1192", "ref": null, "amount": 104402}}
+{"document": "Facture I1192 | 3255.98 + 36.81 | Total SAR 3292.79", "target": {"kind": "invoice", "id": "I1192", "ref": null, "amount": 329279}}
+{"document": "Paiement P1192 SAR 1044.02", "target": {"kind": "payment", "id": "P1192", "ref": null, "amount": 104402}}
+{"document": "فاتورة I1193 | 1546.11 + 4.01 | الإجمالي SAR 1550.12", "target": {"kind": "invoice", "id": "I1193", "ref": null, "amount": 155012}}
+{"document": "سداد P1193 SAR 121.15 المرجع I1193", "target": {"kind": "payment", "id": "P1193", "ref": "I1193", "amount": 12115}}
+{"document": "Invoice I1193 | 1546.11 + 4.01 | Total SAR 1550.12", "target": {"kind": "invoice", "id": "I1193", "ref": null, "amount": 155012}}
+{"document": "Payment P1193 SAR 121.15 Reference I1193", "target": {"kind": "payment", "id": "P1193", "ref": "I1193", "amount": 12115}}
+{"document": "Facture I1193 | 1546.11 + 4.01 | Total SAR 1550.12", "target": {"kind": "invoice", "id": "I1193", "ref": null, "amount": 155012}}
+{"document": "Paiement P1193 SAR 121.15 Référence I1193", "target": {"kind": "payment", "id": "P1193", "ref": "I1193", "amount": 12115}}
+{"document": "فاتورة I1194 | 2568.36 + 77.85 | الإجمالي SAR 2646.21", "target": {"kind": "invoice", "id": "I1194", "ref": null, "amount": 264621}}
+{"document": "سداد P1194 SAR 1602.42 المرجع I1194", "target": {"kind": "payment", "id": "P1194", "ref": "I1194", "amount": 160242}}
+{"document": "Invoice I1194 | 2568.36 + 77.85 | Total SAR 2646.21", "target": {"kind": "invoice", "id": "I1194", "ref": null, "amount": 264621}}
+{"document": "Payment P1194 SAR 1602.42 Reference I1194", "target": {"kind": "payment", "id": "P1194", "ref": "I1194", "amount": 160242}}
+{"document": "Facture I1194 | 2568.36 + 77.85 | Total SAR 2646.21", "target": {"kind": "invoice", "id": "I1194", "ref": null, "amount": 264621}}
+{"document": "Paiement P1194 SAR 1602.42 Référence I1194", "target": {"kind": "payment", "id": "P1194", "ref": "I1194", "amount": 160242}}
+{"document": "فاتورة I1195 | 8911.14 + 11.94 | الإجمالي SAR 8923.08", "target": {"kind": "invoice", "id": "I1195", "ref": null, "amount": 892308}}
+{"document": "سداد P1195 SAR 4775.39 المرجع I1195", "target": {"kind": "payment", "id": "P1195", "ref": "I1195", "amount": 477539}}
+{"document": "Invoice I1195 | 8911.14 + 11.94 | Total SAR 8923.08", "target": {"kind": "invoice", "id": "I1195", "ref": null, "amount": 892308}}
+{"document": "Payment P1195 SAR 4775.39 Reference I1195", "target": {"kind": "payment", "id": "P1195", "ref": "I1195", "amount": 477539}}
+{"document": "Facture I1195 | 8911.14 + 11.94 | Total SAR 8923.08", "target": {"kind": "invoice", "id": "I1195", "ref": null, "amount": 892308}}
+{"document": "Paiement P1195 SAR 4775.39 Référence I1195", "target": {"kind": "payment", "id": "P1195", "ref": "I1195", "amount": 477539}}
+{"document": "فاتورة I1196 | 4346.72 + 94.32 | الإجمالي SAR 4441.04", "target": {"kind": "invoice", "id": "I1196", "ref": null, "amount": 444104}}
+{"document": "سداد P1196 SAR 1019.41", "target": {"kind": "payment", "id": "P1196", "ref": null, "amount": 101941}}
+{"document": "Invoice I1196 | 4346.72 + 94.32 | Total SAR 4441.04", "target": {"kind": "invoice", "id": "I1196", "ref": null, "amount": 444104}}
+{"document": "Payment P1196 SAR 1019.41", "target": {"kind": "payment", "id": "P1196", "ref": null, "amount": 101941}}
+{"document": "Facture I1196 | 4346.72 + 94.32 | Total SAR 4441.04", "target": {"kind": "invoice", "id": "I1196", "ref": null, "amount": 444104}}
+{"document": "Paiement P1196 SAR 1019.41", "target": {"kind": "payment", "id": "P1196", "ref": null, "amount": 101941}}
+{"document": "فاتورة I1197 | 7533.40 + 62.92 | الإجمالي SAR 7596.32", "target": {"kind": "invoice", "id": "I1197", "ref": null, "amount": 759632}}
+{"document": "سداد P1197 SAR 5183.93 المرجع I1197", "target": {"kind": "payment", "id": "P1197", "ref": "I1197", "amount": 518393}}
+{"document": "Invoice I1197 | 7533.40 + 62.92 | Total SAR 7596.32", "target": {"kind": "invoice", "id": "I1197", "ref": null, "amount": 759632}}
+{"document": "Payment P1197 SAR 5183.93 Reference I1197", "target": {"kind": "payment", "id": "P1197", "ref": "I1197", "amount": 518393}}
+{"document": "Facture I1197 | 7533.40 + 62.92 | Total SAR 7596.32", "target": {"kind": "invoice", "id": "I1197", "ref": null, "amount": 759632}}
+{"document": "Paiement P1197 SAR 5183.93 Référence I1197", "target": {"kind": "payment", "id": "P1197", "ref": "I1197", "amount": 518393}}
+{"document": "فاتورة I1198 | 4191.66 + 39.98 | الإجمالي SAR 4231.64", "target": {"kind": "invoice", "id": "I1198", "ref": null, "amount": 423164}}
+{"document": "سداد P1198 SAR 773.70 المرجع I1198", "target": {"kind": "payment", "id": "P1198", "ref": "I1198", "amount": 77370}}
+{"document": "Invoice I1198 | 4191.66 + 39.98 | Total SAR 4231.64", "target": {"kind": "invoice", "id": "I1198", "ref": null, "amount": 423164}}
+{"document": "Payment P1198 SAR 773.70 Reference I1198", "target": {"kind": "payment", "id": "P1198", "ref": "I1198", "amount": 77370}}
+{"document": "Facture I1198 | 4191.66 + 39.98 | Total SAR 4231.64", "target": {"kind": "invoice", "id": "I1198", "ref": null, "amount": 423164}}
+{"document": "Paiement P1198 SAR 773.70 Référence I1198", "target": {"kind": "payment", "id": "P1198", "ref": "I1198", "amount": 77370}}
+{"document": "فاتورة I1199 | 6880.26 + 0.91 | الإجمالي SAR 6881.17", "target": {"kind": "invoice", "id": "I1199", "ref": null, "amount": 688117}}
+{"document": "سداد P1199 SAR 1117.65 المرجع I1199", "target": {"kind": "payment", "id": "P1199", "ref": "I1199", "amount": 111765}}
+{"document": "Invoice I1199 | 6880.26 + 0.91 | Total SAR 6881.17", "target": {"kind": "invoice", "id": "I1199", "ref": null, "amount": 688117}}
+{"document": "Payment P1199 SAR 1117.65 Reference I1199", "target": {"kind": "payment", "id": "P1199", "ref": "I1199", "amount": 111765}}
+{"document": "Facture I1199 | 6880.26 + 0.91 | Total SAR 6881.17", "target": {"kind": "invoice", "id": "I1199", "ref": null, "amount": 688117}}
+{"document": "Paiement P1199 SAR 1117.65 Référence I1199", "target": {"kind": "payment", "id": "P1199", "ref": "I1199", "amount": 111765}}
