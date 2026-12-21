@@ -1,6 +1,10 @@
 # Athmar Finance LLM | دراسة التنفيذ ودليل المختبر
 
-[دفتر Colab](Athmar-Colab.ipynb) · [نتائج الاختبار](results.json) · [تنزيل الأوزان الرسمية بحجم 1.12 غيغابايت](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf)
+[![فتح دفتر تدريب أثمار على Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MoatasimFaroog1111/Luna/blob/main/Athmar-T4.ipynb)
+
+لتدريب QLoRA اختر **Runtime → Change runtime type → T4 GPU** ثم **Runtime → Run all**. يتطلب التدريب توفر T4 في حسابك. يولّد الدفتر البيانات الاصطناعية ويقارن النموذج على نفس النصوص الـ180 قبل التدريب وبعده. احفظ ملف `Athmar-T4.zip` الذي يضم أوزان التعديل وتقرير `comparison.json` قبل انتهاء الجلسة. إذا تعذر الوصول عبر GitHub، نزّل [دفتر T4](Athmar-T4.ipynb) وافتحه عبر **File → Upload notebook**.
+
+[دفتر التجربة القديم](Athmar-Colab.ipynb) · [نتائج الاختبار](results.json) · [تنزيل الأوزان الرسمية بحجم 1.12 غيغابايت](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf)
 
 يتحقق benchmark.py من بصمة SHA-256 قبل التشغيل. مرّر مسار الملف المحلي كأول وسيط.
 
